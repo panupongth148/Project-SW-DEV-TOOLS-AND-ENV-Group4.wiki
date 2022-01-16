@@ -30,7 +30,7 @@
 
 * แสดงแนวคิดด้วย GitHub Flavoured Markdown กล่าวถึงผู้ร่วมทีม โต้ตอบด้วยอีโมจิ ชี้แจงด้วยไฟล์แนบ และดูข้อมูลอ้างอิงจากการ commit
 * PRs, releases และ deployment ประสานงานโดยมอบหมายผู้ร่วมทีม โดยจะมีประโยชน์ต่อผู้ที่ใช้ Github ในการทำงาน
-![comment](https://github.githubassets.com/images/modules/site/issues/illo/video-frame.webp)
+
 * สร้างมุมมองแยกโดยจาก sprints, backlogs, teams, or releases. Rank, group, sort, and filter issues ของแต่ละอันแยกกันได้
 * มี shortcut สำหรับ keyboard ทำให้ทำงานได้รวดเร็วมากขึ้น
 
