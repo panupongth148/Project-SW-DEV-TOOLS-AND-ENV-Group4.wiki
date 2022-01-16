@@ -64,7 +64,14 @@
 * Communication
 สามารถ Tag หรือ Comment เพื่อนร่วมทีมได้อย่าง Real time ทำให้สื่อสารกันได้อย่างสะดวก
 
+
+**Board view**
+
 ![Board Asana](https://contentshifu.com/wp-content/uploads/2021/04/Asana_Board-View.png)
+
+**My Tasks view**
+
+![My Tasks Asana](https://contentshifu.com/wp-content/uploads/2021/04/Asana_My-Tasks.png)
 
 #### Asana แบ่งแพ็กเกจราคาเป็น 4 แผน ได้แก่
 
