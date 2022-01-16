@@ -100,8 +100,8 @@
 #### feature 
 * 
 
-**kanban board**
-![Kanban Board](https://getnave.com/blog/wp-content/uploads/2018/03/kanban-board-in-trello.jpg)
+**Trello Board**
+![Trello Board](https://getnave.com/blog/wp-content/uploads/2018/03/kanban-board-in-trello.jpg)
 * Power-Ups ตือกการนำฟังก์ชันหรือแอปพลิเคชันต่างๆเพิ่มเติม รวมเข้ากับ Board ของเราเพื่อเพิ่มศักยภาพในการทำงานให้ดียิ่งขึ้น ยกตัวอย่างเช่น Calendar, Google Drive
 
 **Power-Ups**
