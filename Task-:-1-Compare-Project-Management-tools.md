@@ -107,6 +107,9 @@
 **Power-Ups**
 ![Power-Ups](https://assets-global.website-files.com/5ef30243b02a260f4e3aded8/5f78d191f9bbf4e713e3b329_FR_qbQJQbekRzXZa5Kx_uKPBYOx77muj4GiKEXNTwC166iV6iB2OoEXEyBosH2cDMUImj-pSyW8GuBgRLCKPJjreQgK6FPv98BHqSISC-uGk44ou7-bcg86jKo7Czs4GbYxI_Exr.jpeg)
 
+**Trello Plan**
+![Trello Plan](https://media.discordapp.net/attachments/932275508085923840/932275523969765497/unknown.png)
+
 #### ข้อเสีย
 * ถ้าต้องการใช้ Feature มากขึ้นต้องซื้อแพ็คเกจเพิ่มเช่น การใช้ Board แบบไม่จำกัด, พื้นที่การเก็บข้อมูลแบบไม่จำกัด เป็นต้น
 * สร้าง Subtask ใน Card ไม่ได้ สร้างได้แค่ Checklist
