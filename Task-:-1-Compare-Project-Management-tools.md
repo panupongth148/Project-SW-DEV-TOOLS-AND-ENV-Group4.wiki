@@ -107,6 +107,12 @@
 **Power-Ups**
 ![Power-Ups](https://assets-global.website-files.com/5ef30243b02a260f4e3aded8/5f78d191f9bbf4e713e3b329_FR_qbQJQbekRzXZa5Kx_uKPBYOx77muj4GiKEXNTwC166iV6iB2OoEXEyBosH2cDMUImj-pSyW8GuBgRLCKPJjreQgK6FPv98BHqSISC-uGk44ou7-bcg86jKo7Czs4GbYxI_Exr.jpeg)
 
+#### Trello มีแพ็กเกจราคาทั้งหมด 4 แบบ คือ
+* Free 
+* Standard 5$ ต่อเดือน 
+* Premium 10$ ต่อเดือน 
+* Enterprise 
+
 **Trello Plan**
 ![Trello Plan](https://media.discordapp.net/attachments/932275508085923840/932275523969765497/unknown.png)
 
