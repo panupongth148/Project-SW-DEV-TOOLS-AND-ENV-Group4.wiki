@@ -100,7 +100,7 @@
 #### feature 
 * 
 **kanban board**
-![Kanban Board](https://www.researchgate.net/profile/Erkka-Niemi/publication/306162393/figure/fig1/AS:614068838735872@1523416828614/Online-Kanban-board-Trello-is-used-for-requirement-management-and-documentation-The.png)
+![Kanban Board](https://getnave.com/blog/wp-content/uploads/2018/03/kanban-board-in-trello.jpg)
 
 #### ข้อเสีย
 * ถ้าต้องการใช้ Feature มากขึ้นต้องซื้อแพ็คเกจเพิ่มเช่น การใช้ Board แบบไม่จำกัด, พื้นที่การเก็บข้อมูลแบบไม่จำกัด เป็นต้น
