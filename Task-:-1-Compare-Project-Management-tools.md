@@ -17,7 +17,13 @@
 * สามารถปรับเปลี่ยนรูปแบบ การโชว์ project plan ได้เป็นรูปแบบ board คล้ายรูปแบบจริง และ table ที่เน้นกระชับดูง่าย
 การกรอง จัดเรียง และจัดกลุ่มปัญหาและการรองรับคำขอ ปรับแต่งตามความต้องการของคุณด้วยฟิลด์แบบกำหนดเองและมุมมองที่บันทึกไว้
 
+**board view**
+
 ![board](https://github.githubassets.com/images/modules/site/issues/layout-board.png)
+
+**table view**
+
+![table view](https://cdn.discordapp.com/attachments/872819316507152434/932246693263601715/unknown.png)
 
 * การแบ่งปัญหาเป็นย่อยๆ กำหนดสถานะ 
 
