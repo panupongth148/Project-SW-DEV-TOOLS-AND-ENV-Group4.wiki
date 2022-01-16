@@ -101,6 +101,8 @@
 * 
 **kanban board**
 ![Kanban Board](https://getnave.com/blog/wp-content/uploads/2018/03/kanban-board-in-trello.jpg)
+**Power-Ups**
+![Power-Ups](https://assets-global.website-files.com/5ef30243b02a260f4e3aded8/5f78d191f9bbf4e713e3b329_FR_qbQJQbekRzXZa5Kx_uKPBYOx77muj4GiKEXNTwC166iV6iB2OoEXEyBosH2cDMUImj-pSyW8GuBgRLCKPJjreQgK6FPv98BHqSISC-uGk44ou7-bcg86jKo7Czs4GbYxI_Exr.jpeg)
 
 #### ข้อเสีย
 * ถ้าต้องการใช้ Feature มากขึ้นต้องซื้อแพ็คเกจเพิ่มเช่น การใช้ Board แบบไม่จำกัด, พื้นที่การเก็บข้อมูลแบบไม่จำกัด เป็นต้น
