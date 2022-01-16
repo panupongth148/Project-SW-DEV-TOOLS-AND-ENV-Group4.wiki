@@ -10,9 +10,11 @@
 ### Github project
 
 feature 
-![board](https://github.githubassets.com/images/modules/site/issues/layout-board.png)
+
 สามารถปรับเปลี่ยนรูปแบบ การโชว์ project plan ได้เป็นรูปแบบ board คล้ายรูปแบบจริง และ table ที่เน้นกระชับดูง่าย
 การกรอง จัดเรียง และจัดกลุ่มปัญหาและการรองรับคำขอ ปรับแต่งตามความต้องการของคุณด้วยฟิลด์แบบกำหนดเองและมุมมองที่บันทึกไว้
+
+![board](https://github.githubassets.com/images/modules/site/issues/layout-board.png)
 
 การแบ่งปัญหาเป็นย่อยๆ กำหนดสถานะ 
 
@@ -33,5 +35,6 @@ PRs, releases และ deployment ประสานงานโดยมอบ
 ข้อเสีย
 
 ข้อมูลมีจำกัด
-อยากได้ feature เพิ่มต้องจ่ายเงินเพิ่มเป็นรายปี
+อยากได้ feature 
+เพิ่มต้องจ่ายเงินเพิ่มเป็นรายปี
 การทำอัติโนมัติต่างๆจำกัด
