@@ -8,4 +8,29 @@
 
 ## 3 Tools ที่นำมาเปรียบเทียบ
 ### Github project
-![](https://lh3.googleusercontent.com/ox-UjMO-8LEm_5EeKvFZkxB1VQWZSvYkLq7FJmzhYTJwR6wNnwQLeWsUeol8O3IREZKsBhOizB67Tc-IcvAyPt660w=w640-h400-e365-rj-sc0x00ffffff)
+
+feature 
+สามารถปรับเปลี่ยนรูปแบบ การโชว์ project plan ได้เป็นรูปแบบ board คล้ายรูปแบบจริง และ table ที่เน้นกระชับดูง่าย
+การกรอง จัดเรียง และจัดกลุ่มปัญหาและการรองรับคำขอ ปรับแต่งตามความต้องการของคุณด้วยฟิลด์แบบกำหนดเองและมุมมองที่บันทึกไว้
+
+การแบ่งปัญหาเป็นย่อยๆ กำหนดสถานะ 
+
+แสดงแนวคิดด้วย GitHub Flavoured Markdown กล่าวถึงผู้ร่วมทีม โต้ตอบด้วยอีโมจิ ชี้แจงด้วยไฟล์แนบ และดูข้อมูลอ้างอิงจากการ commit
+PRs, releases และ deployment ประสานงานโดยมอบหมายผู้ร่วมทีม โดยจะมีประโยชน์ต่อผู้ที่ใช้ Github ในการทำงาน
+
+สร้างมุมมองแยกโดยจาก sprints, backlogs, teams, or releases. Rank, group, sort, and filter issues ของแต่ละอันแยกกันได้
+มี shortcut สำหรับ keyboard ทำให้ทำงานได้รวดเร็วมากขึ้น
+
+สร้างfield สำหรับปัญหาใหม่ได้
+
+มีการคำนวณ คาดการณ์ กราฟการคำนวณแนวโน้มต่างๆ
+
+มีfeature กำหนกการทำงานอัติโนมัติ
+
+มี mobile platform
+
+ข้อเสีย
+
+ข้อมูลมีจำกัด
+อยากได้ feature เพิ่มต้องจ่ายเงินเพิ่มเป็นรายปี
+การทำอัติโนมัติต่างๆจำกัด
