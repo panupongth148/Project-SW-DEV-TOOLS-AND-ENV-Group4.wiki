@@ -98,11 +98,14 @@
 <img src="https://www.mindphp.com/images/MApplicationForm/Trello_logo.png" width="500">
 
 #### feature 
-* 
+* Trello Board คือการนำ Kanban Board มาใช้ในรูปแบบออนไลน์โดยจะเป็นการที่เราเอา Post-it มาแปะๆเพื่อรวมไอเดียหรือสิ่งที่ต้องทำทุกอย่างลงในนั้นและยังสามารถแปะไฟล์และเขียนข้อมูลกำกับไปด้วยได้
+* รับรองการทำงานในหลาย platform ทั้งในโทรศัพธ์ เว็บ และ PC
+* สามรถใช้งานในแบบoffline
 
 **Trello Board**
 ![Trello Board](https://getnave.com/blog/wp-content/uploads/2018/03/kanban-board-in-trello.jpg)
-* Power-Ups ตือกการนำฟังก์ชันหรือแอปพลิเคชันต่างๆเพิ่มเติม รวมเข้ากับ Board ของเราเพื่อเพิ่มศักยภาพในการทำงานให้ดียิ่งขึ้น ยกตัวอย่างเช่น Calendar, Google Drive
+
+* Power-Ups ตือการนำฟังก์ชันหรือแอปพลิเคชันต่างๆเพิ่มเติม รวมเข้ากับ Board ของเราเพื่อเพิ่มศักยภาพในการทำงานให้ดียิ่งขึ้น ยกตัวอย่างเช่น Calendar, Google Drive
 
 **Power-Ups**
 ![Power-Ups](https://assets-global.website-files.com/5ef30243b02a260f4e3aded8/5f78d191f9bbf4e713e3b329_FR_qbQJQbekRzXZa5Kx_uKPBYOx77muj4GiKEXNTwC166iV6iB2OoEXEyBosH2cDMUImj-pSyW8GuBgRLCKPJjreQgK6FPv98BHqSISC-uGk44ou7-bcg86jKo7Czs4GbYxI_Exr.jpeg)
@@ -111,7 +114,7 @@
 * Free 
 * Standard 5$ ต่อเดือน 
 * Premium 10$ ต่อเดือน 
-* Enterprise 
+* Enterprise ราคาขึ้นอยู่กับการที่การเจรจากับ Trello  
 
 **Trello Plan**
 ![Trello Plan](https://media.discordapp.net/attachments/932275508085923840/932275523969765497/unknown.png)
