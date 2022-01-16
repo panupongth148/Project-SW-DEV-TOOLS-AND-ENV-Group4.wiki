@@ -6,45 +6,49 @@
 * Redmine
 * Notion
 
+---
+
 ## 3 Tools ที่นำมาเปรียบเทียบ
 ### Github project
+<img src="https://pngimg.com/uploads/github/github_PNG15.png" width="500">
 
-feature 
+#### feature 
 
-สามารถปรับเปลี่ยนรูปแบบ การโชว์ project plan ได้เป็นรูปแบบ board คล้ายรูปแบบจริง และ table ที่เน้นกระชับดูง่าย
+* สามารถปรับเปลี่ยนรูปแบบ การโชว์ project plan ได้เป็นรูปแบบ board คล้ายรูปแบบจริง และ table ที่เน้นกระชับดูง่าย
 การกรอง จัดเรียง และจัดกลุ่มปัญหาและการรองรับคำขอ ปรับแต่งตามความต้องการของคุณด้วยฟิลด์แบบกำหนดเองและมุมมองที่บันทึกไว้
 
 ![board](https://github.githubassets.com/images/modules/site/issues/layout-board.png)
 
-การแบ่งปัญหาเป็นย่อยๆ กำหนดสถานะ 
+* การแบ่งปัญหาเป็นย่อยๆ กำหนดสถานะ 
 
 ![break issue](https://github.githubassets.com/images/modules/site/issues/issue-tasks-progress.h264.mp4)
 
-แสดงแนวคิดด้วย GitHub Flavoured Markdown กล่าวถึงผู้ร่วมทีม โต้ตอบด้วยอีโมจิ ชี้แจงด้วยไฟล์แนบ และดูข้อมูลอ้างอิงจากการ commit
-PRs, releases และ deployment ประสานงานโดยมอบหมายผู้ร่วมทีม โดยจะมีประโยชน์ต่อผู้ที่ใช้ Github ในการทำงาน
+* แสดงแนวคิดด้วย GitHub Flavoured Markdown กล่าวถึงผู้ร่วมทีม โต้ตอบด้วยอีโมจิ ชี้แจงด้วยไฟล์แนบ และดูข้อมูลอ้างอิงจากการ commit
+* PRs, releases และ deployment ประสานงานโดยมอบหมายผู้ร่วมทีม โดยจะมีประโยชน์ต่อผู้ที่ใช้ Github ในการทำงาน
 ![comment](https://github.githubassets.com/images/modules/site/issues/illo/video-frame.webp)
-สร้างมุมมองแยกโดยจาก sprints, backlogs, teams, or releases. Rank, group, sort, and filter issues ของแต่ละอันแยกกันได้
-มี shortcut สำหรับ keyboard ทำให้ทำงานได้รวดเร็วมากขึ้น
+* สร้างมุมมองแยกโดยจาก sprints, backlogs, teams, or releases. Rank, group, sort, and filter issues ของแต่ละอันแยกกันได้
+* มี shortcut สำหรับ keyboard ทำให้ทำงานได้รวดเร็วมากขึ้น
 
-สร้างfield สำหรับปัญหาใหม่ได้
+* สร้างfield สำหรับปัญหาใหม่ได้
 
-มีการคำนวณ คาดการณ์ กราฟการคำนวณแนวโน้มต่างๆ
+* มีการคำนวณ คาดการณ์ กราฟการคำนวณแนวโน้มต่างๆ
 
-มีfeature กำหนกการทำงานอัติโนมัติ
+* มีfeature กำหนกการทำงานอัติโนมัติ
 
-มี mobile platform
+* มี mobile platform
 
-ข้อเสีย
+#### ข้อเสีย
 
-ข้อมูลมีจำกัด
-อยากได้ feature 
-เพิ่มต้องจ่ายเงินเพิ่มเป็นรายปี
-การทำอัติโนมัติต่างๆจำกัด
+* ข้อมูลมีจำกัด
+* อยากได้ feature เพิ่มต้องจ่ายเงินเพิ่มเป็นรายปี
+* การทำอัตโนมัติต่างๆจำกัด
+
+---
 
 ### Asana
 <img src="http://newblog.24fix.co/wp-content/uploads/2020/12/asana.png" width="500">
   
- feature 
+#### feature 
 
 * Project Management
 ส่งเสริมการทำงานร่วมกันทำให้สามารถรู้ได้ว่าแต่ละคนกำลังทำอะไรอยู่
@@ -57,7 +61,7 @@ PRs, releases และ deployment ประสานงานโดยมอบ
 
 ![Board Asana](https://contentshifu.com/wp-content/uploads/2021/04/Asana_Board-View.png)
 
- Asana แบ่งแพ็กเกจราคาเป็น 4 แผน ได้แก่
+#### Asana แบ่งแพ็กเกจราคาเป็น 4 แผน ได้แก่
 
 * Basic เริ่มต้นที่ $0 ต่อเดือน เพื่มสมาชิกในทีมได้สูงสุด 15 คน
 
@@ -75,3 +79,5 @@ PRs, releases และ deployment ประสานงานโดยมอบ
 * แถบ status ซึ่งเป็นฟีเจอร์ที่น่าใช้แต่ต้องเสียเงินเพิ่ม
 * Column มีฟีเจอร์ให้เลือกน้อยหากเปรียบเทียบเวอร์ชั่นฟรีกับซอฟต์แวร์ตัวอื่น
 * การใช้งานมีค่อนข้างซับซ้อนต้องใช้เวลาในการเรียนรู้
+
+---
