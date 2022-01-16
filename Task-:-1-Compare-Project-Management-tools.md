@@ -101,7 +101,7 @@
 * 
 **kanban board**
 ![Kanban Board](https://getnave.com/blog/wp-content/uploads/2018/03/kanban-board-in-trello.jpg)
-*Power-Ups ตือกการนำฟังก์ชันหรือแอปพลิเคชันต่างๆเพิ่มเติม รวมเข้ากับ Board ของเราเพื่อเพิ่มศักยภาพในการทำงานให้ดียิ่งขึ้น ยกตัวอย่างเช่น Calendar, Google Drive
+* Power-Ups ตือกการนำฟังก์ชันหรือแอปพลิเคชันต่างๆเพิ่มเติม รวมเข้ากับ Board ของเราเพื่อเพิ่มศักยภาพในการทำงานให้ดียิ่งขึ้น ยกตัวอย่างเช่น Calendar, Google Drive
 **Power-Ups**
 ![Power-Ups](https://assets-global.website-files.com/5ef30243b02a260f4e3aded8/5f78d191f9bbf4e713e3b329_FR_qbQJQbekRzXZa5Kx_uKPBYOx77muj4GiKEXNTwC166iV6iB2OoEXEyBosH2cDMUImj-pSyW8GuBgRLCKPJjreQgK6FPv98BHqSISC-uGk44ou7-bcg86jKo7Czs4GbYxI_Exr.jpeg)
 
