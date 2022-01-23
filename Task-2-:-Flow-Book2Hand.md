@@ -24,8 +24,16 @@
 
 ## **Feature :** ค้นหาหนังสือ
 ### frontend
-![managef](https://cdn.discordapp.com/attachments/930023382894915657/934781269173219378/unknown.png)
+![managef](https://cdn.discordapp.com/attachments/930023382894915657/934801669869404160/unknown.png)
 ### backend
-![manageb](https://cdn.discordapp.com/attachments/930023382894915657/934787004460306432/unknown.png)
+![manageb](https://cdn.discordapp.com/attachments/930023382894915657/934801841663905802/unknown.png)
 ### database
-![managed](https://cdn.discordapp.com/attachments/930023382894915657/934789514608656484/unknown.png)
+![managed](https://cdn.discordapp.com/attachments/930023382894915657/934801907116015707/unknown.png)
+
+## **Feature :** จัดการตะกร้าสินค้า
+### frontend
+![managef](https://cdn.discordapp.com/attachments/930023382894915657/934805860616634428/unknown.png)
+### backend
+![manageb](https://cdn.discordapp.com/attachments/930023382894915657/934806296060919818/unknown.png)
+### database
+![managed](https://cdn.discordapp.com/attachments/930023382894915657/934806380240572416/unknown.png)
