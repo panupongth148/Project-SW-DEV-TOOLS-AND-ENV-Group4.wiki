@@ -12,7 +12,7 @@
 ### backend
 ![buysellbackend](https://media.discordapp.net/attachments/930023382894915657/934781834112417862/unknown.png)
 ### database
-![databasebuysell](https://media.discordapp.net/attachments/930023382894915657/934782179236528138/unknown.png)
+![databasebuysell](https://cdn.discordapp.com/attachments/930023382894915657/934787713754857532/unknown.png)
 
 ## **Feature :** จัดการหนังสือ
 ### frontend
