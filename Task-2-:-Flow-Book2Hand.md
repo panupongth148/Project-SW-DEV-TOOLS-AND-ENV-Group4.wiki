@@ -45,3 +45,19 @@
 ![payback](https://cdn.discordapp.com/attachments/932275508085923840/934823517671809094/unknown.png)
 ### database
 ![paydata](https://cdn.discordapp.com/attachments/932275508085923840/934823733581971496/unknown.png)
+
+## **Feature :** แก้ไขข้อมูลส่วนตัว
+### frontend
+![editfront](https://cdn.discordapp.com/attachments/932275508085923840/934824392117075978/unknown.png)
+### backend
+![editback](https://cdn.discordapp.com/attachments/932275508085923840/934824493183029298/unknown.png)
+### database
+![editdata](https://cdn.discordapp.com/attachments/932275508085923840/934824609616891994/unknown.png)
+
+## **Feature :** รีวิว
+### frontend
+![reviewfront](https://cdn.discordapp.com/attachments/932275508085923840/934824927150870668/unknown.png)
+### backend
+![reviewback](https://cdn.discordapp.com/attachments/932275508085923840/934825041516986379/unknown.png)
+### database
+![reviewdata](https://cdn.discordapp.com/attachments/932275508085923840/934825106767761448/unknown.png)
