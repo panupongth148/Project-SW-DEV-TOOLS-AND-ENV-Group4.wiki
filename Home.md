@@ -5,5 +5,6 @@
 
 ## Assignments
 [Task 1](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Task-:-1-Compare-Project-Management-tools)
+[Task 2](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Task-2-:-Flow-Book2Hand)
 
 
