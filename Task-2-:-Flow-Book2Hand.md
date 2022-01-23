@@ -37,3 +37,11 @@
 ![manageb](https://cdn.discordapp.com/attachments/930023382894915657/934806296060919818/unknown.png)
 ### database
 ![managed](https://cdn.discordapp.com/attachments/930023382894915657/934806380240572416/unknown.png)
+
+## **Feature :** ชำระเงิน
+### frontend
+![payfront](https://cdn.discordapp.com/attachments/932275508085923840/934823236477284422/unknown.png)
+### backend
+![payback](https://cdn.discordapp.com/attachments/932275508085923840/934823517671809094/unknown.png)
+### database
+![paydata](https://cdn.discordapp.com/attachments/932275508085923840/934823733581971496/unknown.png)
