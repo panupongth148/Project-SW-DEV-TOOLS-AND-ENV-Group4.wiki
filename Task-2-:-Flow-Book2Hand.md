@@ -7,7 +7,7 @@
 # Technical
 ## **Feature :** ซื้อขายหนังสือ
 ### frontend
-![frontbutsell](https://media.discordapp.net/attachments/930023382894915657/934781269173219378/unknown.png?width=828&height=670)
+![frontbutsell](https://cdn.discordapp.com/attachments/930023382894915657/934781269173219378/unknown.png)
 ### backend
 ![buysellbackend](https://media.discordapp.net/attachments/930023382894915657/934781834112417862/unknown.png)
 ### database
