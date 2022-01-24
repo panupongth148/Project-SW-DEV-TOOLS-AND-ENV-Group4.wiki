@@ -23,6 +23,8 @@
 ### 7. Book Edit
 ผู้ขายสามารถทำการลบหรือแก้ไขข้อมูลของหนังสือเล่มที่เลือกได้
 
+***
+
 # UI Flow
 ![UIFlow](https://cdn.discordapp.com/attachments/930023382894915657/934780081514110986/unknown.png)
 # Acceptance tests
