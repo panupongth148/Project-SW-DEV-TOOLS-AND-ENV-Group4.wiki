@@ -18,10 +18,10 @@
 > เป็น Branch หลักที่ถูกสร้างขึ้นมาตั้งแต่แรก โดยจะเป็นศูนย์กลางของตัวโปรเจค และเป็น Branch ที่จะใช้ในการ Deploy โปรเจคขึ้น Server
 
 ### 2. Branch Develop
-> เป็น Branch ที่แตกออกมาจาก Branch Main โดยเมื่อ Developer ทำการพัฒนา Code เสร็จแล้วจะนำมาเก็บไว้ แล้วทำการทดสอบหา Bug และ Error แก้ไข แล้วจึงทำการส่ง Pull Request เพื่อที่จะรวมเข้าไปที่ Branch Integration และ Branch Main
+> เป็น Branch ที่แตกออกมาจาก Branch Main โดยเมื่อ Developer ทำการพัฒนา Code เสร็จแล้วจะนำมาเก็บไว้ แล้วทำการทดสอบหา Bug และ Error แก้ไข แล้วจึงทำการรวมเข้าไปที่ Branch Main
 
 ### 3. Branch Feature
-> เป็น Branch ที่แตกออกมาจาก Branch Develop โดยใช้สำหรับการพัฒนา Feature แต่ละส่วน ซึ่งจะไม่มีการนำ Feature อื่นที่ไม่เกี่ยวข้องมาทำในนี้ หลังจากทำ Feature แต่ละตัวเสร็จก็จะทำการรวมกลับไปที่ Branch Develop และลบ Branch Feature ที่เสร็จแล้วทิ้งไป
+> เป็น Branch ที่แตกออกมาจาก Branch Develop โดยใช้สำหรับการพัฒนา Feature แต่ละส่วน ซึ่งจะไม่มีการนำ Feature อื่นที่ไม่เกี่ยวข้องมาทำในนี้ หลังจากทำ Feature แต่ละตัวเสร็จก็จะทำการส่ง Pull Request เพื่อที่จะรวมกลับไปที่ Branch Develop และลบ Branch Feature ที่เสร็จแล้วทิ้งไป
 
 ### 4. Branch Release
 > เป็น Branch ที่แตกออกมาจาก Branch Develop โดยจะใช้สำหรับให้ Tester ตรวจสอบงานจาก Branch Develop ก่อนที่จะออกมาเป็น Product และหลังจากตรวจสอบเสร็จสิ้นก็จะทำการรวมกลับไปที่ Branch Develop เป็น Version ล่าสุด และรวมไปที่ Branch Main เป็นงานที่เสร็จแล้วสำหรับส่งมอบให้ลูกค้า
