@@ -1,5 +1,6 @@
 # Feature จัดการหนังสือ
 ## User Flow
+![UserFlowEditBook](https://cdn.discordapp.com/attachments/936973271646220378/936987109783384084/unknown.png)
 ประกอบด้วยหน้าต่าง ๆ ดังนี้
 
 ## 1. Login
@@ -15,11 +16,12 @@
 ผู้ขายสามารถทำการลบหรือแก้ไขข้อมูลของหนังสือเล่มที่เลือกได้
 
 ## UI Flow
+![UIEditBook](https://cdn.discordapp.com/attachments/936973271646220378/936987384313163866/unknown.png)
 
 ## Acceptance test
 
 ## Frontend
-
+![FrontEdit](https://cdn.discordapp.com/attachments/936973271646220378/936988177078575124/unknown.png)
 ## Backend
-
+![BackEdit](https://cdn.discordapp.com/attachments/936973271646220378/936989089620705290/unknown.png)
 ## Database
