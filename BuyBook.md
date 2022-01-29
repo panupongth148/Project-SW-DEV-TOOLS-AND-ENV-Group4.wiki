@@ -28,7 +28,7 @@
 
 ## Acceptance test
 | Case No. | Case Name | Case Description | Input | Expected Result | Test Result |
-| --- | --- | --- | 1 | 2 | --- | --- |
+| --- | --- | --- | --- | --- | --- |
 
 
 ## Frontend
