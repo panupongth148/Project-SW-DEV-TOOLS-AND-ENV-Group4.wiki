@@ -27,6 +27,8 @@
 ![buybuukIU](https://cdn.discordapp.com/attachments/936973271646220378/936973998355525733/unknown.png)
 
 ## Acceptance test
+| Case No. | Case Name | Case Description | Input | Expected Result | Test Result |
+| --- | --- | --- | --- | --- | --- |
 
 
 ## Frontend
