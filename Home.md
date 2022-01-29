@@ -4,8 +4,10 @@
 [Member](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Member)
 
 ## Assignments
-[Task 1](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Task-:-1-Compare-Project-Management-tools)
+[Task 1](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Task-1-:--Compare-Project-Management-tools)
 
 [Task 2](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Task-2-:-Flow-Book2Hand)
+
+[Task 3](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Task-3-:-Work-Process-and-Branch)
 
 
