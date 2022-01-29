@@ -32,5 +32,5 @@
 ## Frontend
 ![FrontendEditInfo](https://cdn.discordapp.com/attachments/932275508085923840/937011929749258240/unknown.png)
 ## Backend
-
+![BackendEditInfo](https://cdn.discordapp.com/attachments/932275508085923840/937013728073883648/unknown.png)
 ## Database
