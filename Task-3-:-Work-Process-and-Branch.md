@@ -35,6 +35,8 @@
 
 ![Development Workflow](https://media.discordapp.net/attachments/936973271646220378/937326627535327282/14550049531.png)
 
+## ขั้นตอนการทำงาน
+
 * สมาชิกในกลุ่ม Fork repository หลักของทีม มาอยู่ใน Personal repository
 * Clone repository ที่ทำการ folk มาที่เครื่องของตนเอง
 * สร้าง Branch feature ใหม่
@@ -42,7 +44,7 @@
 * Push ส่วนที่ปรับปรุงแก้ไขเข้าไปที่ส่วน Github ของตัวเอง
 * สร้าง Pull request เพื่อนำส่วนที่แก้ไขไปรวมกับ Branch develop
 
-### Pull Request
+## Pull Request
 
 > PR ใช้สื่อสารกับคนภายในทีมว่าโค้ดจาก Feature branch ที่จะนำมารวมนั้นมีการเปลี่ยนแปลงอะไรบ้าง โดยมีประเด็นหลักดังนี้
 * เช็คความเรียบร้อยของงานว่ามีความถูกต้องหรือไม่
