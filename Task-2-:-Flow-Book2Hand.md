@@ -34,10 +34,10 @@
 
 # Technical
 แอพลิเคชั่น Book2Hand มี Feature หลักๆดีงนี้
- *[Feature : ซื้อขายหนังสือ](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/BuyBook)
- *[Feature : จัดการหนังสือ](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/EditBook)
- *[Feature : ค้นหาหนังสือ](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/FindBook)
- *[Feature : จัดการตะกร้าสินค้า](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/EditCart)
- *[Feature : ชำระเงิน](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Payment)
- *[Feature : แก้ไขข้อมูลส่วนตัว](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/EditInfo)
- *[Feature : รีวิว](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Review)
+ -[Feature : ซื้อขายหนังสือ](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/BuyBook)
+ -[Feature : จัดการหนังสือ](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/EditBook)
+ -[Feature : ค้นหาหนังสือ](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/FindBook)
+ -[Feature : จัดการตะกร้าสินค้า](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/EditCart)
+ -[Feature : ชำระเงิน](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Payment)
+ -[Feature : แก้ไขข้อมูลส่วนตัว](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/EditInfo)
+ -[Feature : รีวิว](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Review)
