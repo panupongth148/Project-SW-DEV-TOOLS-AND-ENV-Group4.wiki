@@ -19,7 +19,7 @@
 ![UIEditBook](https://cdn.discordapp.com/attachments/936973271646220378/936987384313163866/unknown.png)
 
 ## Acceptance test
-[Link](https://docs.google.com/spreadsheets/d/1d7AvdnV9hDIRJLwrzE1uoXifmAzCZJBFnNTalwbhJrA/edit?fbclid=IwAR3ktpHRet4iCkeEuB-Omha_dXzbzhBuyWVLu9_aXws5AV_NvT85E-Gbc_A#gid=83336244)
+[ลิงค์สำหรับ Acceptance test ของ feature จัดการหนังสือ](https://docs.google.com/spreadsheets/d/1d7AvdnV9hDIRJLwrzE1uoXifmAzCZJBFnNTalwbhJrA/edit?fbclid=IwAR3ktpHRet4iCkeEuB-Omha_dXzbzhBuyWVLu9_aXws5AV_NvT85E-Gbc_A#gid=83336244)
 
 ## Frontend
 ![FrontEdit](https://cdn.discordapp.com/attachments/936973271646220378/937357307736633354/unknown.png)
