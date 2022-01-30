@@ -16,13 +16,7 @@
 ![UIEditCart](https://cdn.discordapp.com/attachments/936973271646220378/936991297242267718/unknown.png)
 
 ## Acceptance test
-| Case No. | Case Name | Case Description | Input | Expected Result | Test Result |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 1 | 0 | 0 | 0 | 0 | 0 |
-| 1 | 0 | 0 | 0 | 0 | 0 |
-| 1 | 0 | 0 | 0 | 0 | 0 |
-| 1 | 0 | 0 | 0 | 0 | 0 |
-| 1 | 0 | 0 | 0 | 0 | 0 |
+[link](https://docs.google.com/spreadsheets/d/1d7AvdnV9hDIRJLwrzE1uoXifmAzCZJBFnNTalwbhJrA/edit?fbclid=IwAR3ktpHRet4iCkeEuB-Omha_dXzbzhBuyWVLu9_aXws5AV_NvT85E-Gbc_A#gid=258051936)
 
 ## Frontend
 ![FrontEditCart](https://cdn.discordapp.com/attachments/936973271646220378/936986072414560326/unknown.png)
