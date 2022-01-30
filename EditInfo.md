@@ -22,7 +22,7 @@
 ![UI edit profile](https://cdn.discordapp.com/attachments/936973271646220378/937333436950147132/unknown.png)
 
 ## Acceptance test
-[link](https://docs.google.com/spreadsheets/d/1d7AvdnV9hDIRJLwrzE1uoXifmAzCZJBFnNTalwbhJrA/edit?fbclid=IwAR3ktpHRet4iCkeEuB-Omha_dXzbzhBuyWVLu9_aXws5AV_NvT85E-Gbc_A#gid=1047764241)
+[ลิงค์สำหรับ Acceptance test ของ feature แก้ไขข้อมูลส่วนตัว](https://docs.google.com/spreadsheets/d/1d7AvdnV9hDIRJLwrzE1uoXifmAzCZJBFnNTalwbhJrA/edit?fbclid=IwAR3ktpHRet4iCkeEuB-Omha_dXzbzhBuyWVLu9_aXws5AV_NvT85E-Gbc_A#gid=1047764241)
 
 ## Frontend
 ![FrontendEditInfo](https://cdn.discordapp.com/attachments/932275508085923840/937011929749258240/unknown.png)
