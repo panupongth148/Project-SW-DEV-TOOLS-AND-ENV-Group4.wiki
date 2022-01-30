@@ -33,7 +33,7 @@
 [Acceptance Tests](https://l.facebook.com/l.php?u=https%3A%2F%2Fdocs.google.com%2Fspreadsheets%2Fd%2F1d7AvdnV9hDIRJLwrzE1uoXifmAzCZJBFnNTalwbhJrA%2Fedit%3Fusp%3Dsharing%26fbclid%3DIwAR3ktpHRet4iCkeEuB-Omha_dXzbzhBuyWVLu9_aXws5AV_NvT85E-Gbc_A&h=AT3kq87c7frKoMYzfQgg6gpAXfgWy1fsR9DShHs1CkwjxwTND-zQHxaPm_TSsUb53fBXFzI8T6d3it7xEAY0M9G_421SVKyJLK4dpq0I30ysdKi5Kd6t9WzOrL0DBSEAqLYdBw)
 
 # Technical
-แอพลิเคชั่น Book2Hand มี Feature หลักๆดีงนี้
+แอพลิเคชั่น Book2Hand มี Feature หลักๆดังนี้
  - [Feature : ซื้อขายหนังสือ](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/BuyBook)
  - [Feature : จัดการหนังสือ](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/EditBook)
  - [Feature : ค้นหาหนังสือ](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/FindBook)
