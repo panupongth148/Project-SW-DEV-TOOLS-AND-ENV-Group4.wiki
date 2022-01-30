@@ -29,7 +29,6 @@
 ### 5. Branch Hotfixes
 > เป็น Branch ที่แตกออกมาจาก Branch Main โดยจะใช้สำหรับปรับปรุงแก้ไขตัวโปรเจคสำหรับ Deploy หลังจากแก้ไขเสร็จเรียบร้อยจะทำการรวมกลับไปที่ Branch Main และรวมไปที่ Branch Develop หลังจากนั้นจะทำการลบ Branch hotfixes นั้นทิ้งไป
 
-***
 
 # Workflow
 
