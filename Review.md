@@ -20,7 +20,7 @@
 ![UIFlowReview](https://cdn.discordapp.com/attachments/932275508085923840/937016363254419566/unknown.png)
 
 ## Acceptance test
-[link](https://docs.google.com/spreadsheets/d/1d7AvdnV9hDIRJLwrzE1uoXifmAzCZJBFnNTalwbhJrA/edit?fbclid=IwAR3ktpHRet4iCkeEuB-Omha_dXzbzhBuyWVLu9_aXws5AV_NvT85E-Gbc_A#gid=1639363077)
+[link for acceptance test of Review Feature](https://docs.google.com/spreadsheets/d/1d7AvdnV9hDIRJLwrzE1uoXifmAzCZJBFnNTalwbhJrA/edit?fbclid=IwAR3ktpHRet4iCkeEuB-Omha_dXzbzhBuyWVLu9_aXws5AV_NvT85E-Gbc_A#gid=1639363077)
 
 ## Frontend
 ![FrontendReview](https://cdn.discordapp.com/attachments/932275508085923840/937016710198878218/unknown.png)
