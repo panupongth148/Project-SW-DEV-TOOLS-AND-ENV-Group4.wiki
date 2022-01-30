@@ -19,7 +19,7 @@
 ![UISellBook](https://cdn.discordapp.com/attachments/936973271646220378/936996905018343434/unknown.png)
 
 ## Acceptance test
-[link](https://docs.google.com/spreadsheets/d/1d7AvdnV9hDIRJLwrzE1uoXifmAzCZJBFnNTalwbhJrA/edit?fbclid=IwAR3ktpHRet4iCkeEuB-Omha_dXzbzhBuyWVLu9_aXws5AV_NvT85E-Gbc_A#gid=268706358)
+[ลิงค์สำหรับ Acceptance test ของ feature ชำระเงิน](https://docs.google.com/spreadsheets/d/1d7AvdnV9hDIRJLwrzE1uoXifmAzCZJBFnNTalwbhJrA/edit?fbclid=IwAR3ktpHRet4iCkeEuB-Omha_dXzbzhBuyWVLu9_aXws5AV_NvT85E-Gbc_A#gid=268706358)
 
 ## Frontend
 ![FrontSell](https://cdn.discordapp.com/attachments/936973271646220378/936986072414560326/unknown.png)
