@@ -19,13 +19,7 @@
 ![UIEditBook](https://cdn.discordapp.com/attachments/936973271646220378/936987384313163866/unknown.png)
 
 ## Acceptance test
-| Case No. | Case Name | Case Description | Input | Expected Result | Test Result |
-| --- | --- | --- | --- | --- | --- |
-| 1 | 0 | 0 | 0 | 0 | 0 |
-| 1 | 0 | 0 | 0 | 0 | 0 |
-| 1 | 0 | 0 | 0 | 0 | 0 |
-| 1 | 0 | 0 | 0 | 0 | 0 |
-| 1 | 0 | 0 | 0 | 0 | 0 |
+[Link](https://docs.google.com/spreadsheets/d/1d7AvdnV9hDIRJLwrzE1uoXifmAzCZJBFnNTalwbhJrA/edit?fbclid=IwAR3ktpHRet4iCkeEuB-Omha_dXzbzhBuyWVLu9_aXws5AV_NvT85E-Gbc_A#gid=83336244)
 
 ## Frontend
 ![FrontEdit](https://cdn.discordapp.com/attachments/936973271646220378/936988177078575124/unknown.png)
