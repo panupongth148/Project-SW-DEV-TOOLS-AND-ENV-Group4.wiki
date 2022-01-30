@@ -33,7 +33,7 @@
 
 # Technical
 แอพลิเคชั่น Book2Hand มี Feature หลักๆดังนี้
- - [Feature : ซื้อขายหนังสือ](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/BuyBook)
+ - [Feature : นำหนังสือลงตะกร้า](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/BuyBook)
  - [Feature : จัดการหนังสือ](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/EditBook)
  - [Feature : ค้นหาหนังสือ](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/FindBook)
  - [Feature : จัดการตะกร้าสินค้า](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/EditCart)
