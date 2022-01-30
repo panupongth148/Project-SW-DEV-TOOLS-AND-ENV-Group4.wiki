@@ -41,7 +41,7 @@
 ### database
 ![databasebuysell](https://cdn.discordapp.com/attachments/930023382894915657/934793007771832320/unknown.png)
 
-## **Feature :** [จัดการหนังสือ](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/BuyBook)
+## **Feature :** [จัดการหนังสือ](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/EditBook)
 ### frontend
 ![frontbutsell](https://cdn.discordapp.com/attachments/930023382894915657/934794745711038504/unknown.png)
 ### backend
@@ -49,7 +49,7 @@
 ### database
 ![databasebuysell](https://cdn.discordapp.com/attachments/930023382894915657/934795300000903168/unknown.png)
 
-## **Feature :** ค้นหาหนังสือ
+## **Feature :** [ค้นหาหนังสือ](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/FindBook)
 ### frontend
 ![managef](https://cdn.discordapp.com/attachments/930023382894915657/934801669869404160/unknown.png)
 ### backend
@@ -57,7 +57,7 @@
 ### database
 ![managed](https://cdn.discordapp.com/attachments/930023382894915657/934801907116015707/unknown.png)
 
-## **Feature :** จัดการตะกร้าสินค้า
+## **Feature :** [จัดการตะกร้าสินค้า](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/EditCart)
 ### frontend
 ![managef](https://cdn.discordapp.com/attachments/930023382894915657/934805860616634428/unknown.png)
 ### backend
@@ -65,7 +65,7 @@
 ### database
 ![managed](https://cdn.discordapp.com/attachments/930023382894915657/934806380240572416/unknown.png)
 
-## **Feature :** ชำระเงิน
+## **Feature :** [ชำระเงิน](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Payment)
 ### frontend
 ![payfront](https://cdn.discordapp.com/attachments/932275508085923840/934823236477284422/unknown.png)
 ### backend
@@ -73,7 +73,7 @@
 ### database
 ![paydata](https://cdn.discordapp.com/attachments/932275508085923840/934823733581971496/unknown.png)
 
-## **Feature :** แก้ไขข้อมูลส่วนตัว
+## **Feature :** [แก้ไขข้อมูลส่วนตัว](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/EditInfo)
 ### frontend
 ![editfront](https://cdn.discordapp.com/attachments/932275508085923840/934824392117075978/unknown.png)
 ### backend
@@ -81,7 +81,7 @@
 ### database
 ![editdata](https://cdn.discordapp.com/attachments/932275508085923840/934824609616891994/unknown.png)
 
-## **Feature :** รีวิว
+## **Feature :** [รีวิว](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Review)
 ### frontend
 ![reviewfront](https://cdn.discordapp.com/attachments/932275508085923840/934824927150870668/unknown.png)
 ### backend
