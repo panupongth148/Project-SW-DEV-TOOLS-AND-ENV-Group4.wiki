@@ -7,7 +7,11 @@
 * Notion
 
 ---
+## Tools ที่เลือกใช้คือ trello
+### Task Board
 
+ [Link Board ](https://trello.com/invite/b/MolSiWQj/bfb6f77bdb71bd97c59131e08340a069/task-board)
+---
 ## 3 Tools ที่นำมาเปรียบเทียบ
 ### Github project
 <img src="https://pngimg.com/uploads/github/github_PNG15.png" width="500">
