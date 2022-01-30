@@ -30,7 +30,7 @@
 ![buybuukIU](https://cdn.discordapp.com/attachments/936973271646220378/936973998355525733/unknown.png)
 
 ## Acceptance test
-[link](https://docs.google.com/spreadsheets/d/1d7AvdnV9hDIRJLwrzE1uoXifmAzCZJBFnNTalwbhJrA/edit?fbclid=IwAR3ktpHRet4iCkeEuB-Omha_dXzbzhBuyWVLu9_aXws5AV_NvT85E-Gbc_A#gid=83336244)
+[ลิงค์สำหรับ Acceptance test ของ feature นำหนังสือลงตะกร้า](https://docs.google.com/spreadsheets/d/1d7AvdnV9hDIRJLwrzE1uoXifmAzCZJBFnNTalwbhJrA/edit?fbclid=IwAR3ktpHRet4iCkeEuB-Omha_dXzbzhBuyWVLu9_aXws5AV_NvT85E-Gbc_A#gid=83336244)
 
 
 ## Frontend
