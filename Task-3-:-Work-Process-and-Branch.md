@@ -1,4 +1,4 @@
-- [Task 2](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Task-2-:-Flow-Book2Hand)
+- [Task 2 (แก้ไข)](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Task-2-:-Flow-Book2Hand)
 - [Commit message](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4#readme)
 - [Branch Process](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Task-3-:-Work-Process-and-Branch#Feature-Branch-Strategy)
 - [Workflow](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Task-3-:-Work-Process-and-Branch#Workflow)
@@ -26,6 +26,19 @@
 ### 4. Branch Release
 > เป็น Branch ที่แตกออกมาจาก Branch Develop โดยจะใช้สำหรับให้ Tester ตรวจสอบงานจาก Branch Develop ก่อนที่จะออกมาเป็น Product และหลังจากตรวจสอบเสร็จสิ้นก็จะทำการรวมกลับไปที่ Branch Develop เป็น Version ล่าสุด และรวมไปที่ Branch Main เป็นงานที่เสร็จแล้วสำหรับส่งมอบให้ลูกค้า
 
+### 5. Branch Hotfixes
+> เป็น Branch ที่แตกออกมาจาก Branch Main โดยจะใช้สำหรับปรับปรุงแก้ไขตัวโปรเจคสำหรับ Deploy หลังจากแก้ไขเสร็จเรียบร้อยจะทำการรวมกลับไปที่ Branch Main และรวมไปที่ Branch Develop หลังจากนั้นจะทำการลบ Branch hotfixes นั้นทิ้งไป
+
 ***
 
 # Workflow
+
+![Development Workflow](https://media.discordapp.net/attachments/936973271646220378/937326627535327282/14550049531.png)
+
+* สมาชิกในกลุ่ม Fork Github หลักของทีม มาอยู่ใน Personal Repository
+* Clone Repository ที่ทำการ Folk มาที่เครื่องของตนเอง
+* สร้าง Branch Feature ใหม่
+* แก้ไขหรือพัฒนา Feature ของตัวโปรแกรม
+* Push ส่วนที่ปรับปรุงแก้ไขเข้าไปที่ส่วน Github ของตัวเอง
+* สร้าง Pull Request เพื่อนำส่วนที่แก้ไขไปรวมกับ Branch Develop
+
