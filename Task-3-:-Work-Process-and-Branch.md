@@ -33,8 +33,6 @@
 
 # Workflow
 
-### ขั้นตอนการทำงาน
-
 ![Development Workflow](https://media.discordapp.net/attachments/936973271646220378/937326627535327282/14550049531.png)
 
 * สมาชิกในกลุ่ม Fork repository หลักของทีม มาอยู่ใน Personal repository
