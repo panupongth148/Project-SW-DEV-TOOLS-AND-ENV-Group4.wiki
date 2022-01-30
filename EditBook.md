@@ -22,7 +22,7 @@
 [Link](https://docs.google.com/spreadsheets/d/1d7AvdnV9hDIRJLwrzE1uoXifmAzCZJBFnNTalwbhJrA/edit?fbclid=IwAR3ktpHRet4iCkeEuB-Omha_dXzbzhBuyWVLu9_aXws5AV_NvT85E-Gbc_A#gid=83336244)
 
 ## Frontend
-![FrontEdit](https://cdn.discordapp.com/attachments/936973271646220378/936988177078575124/unknown.png)
+![FrontEdit](https://cdn.discordapp.com/attachments/936973271646220378/937357307736633354/unknown.png)
 ## Backend
 ![BackEdit](https://cdn.discordapp.com/attachments/936973271646220378/936989089620705290/unknown.png)
 ## Database
