@@ -1,14 +1,14 @@
 ## Welcome to the Project-SW-DEV-TOOLS-AND-ENV-Group4 wiki!
-**Member**
 
-[Member](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Member)
-[our Trello](https://trello.com/invite/b/MolSiWQj/bfb6f77bdb71bd97c59131e08340a069/task-board)
+* [Member](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Member)
+
+* [our Trello](https://trello.com/invite/b/MolSiWQj/bfb6f77bdb71bd97c59131e08340a069/task-board)
 
 ## Assignments
-[Task 1](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Task-1-:--Compare-Project-Management-tools)
+* [Task 1](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Task-1-:--Compare-Project-Management-tools)
 
-[Task 2](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Task-2-:-Flow-Book2Hand)
+* [Task 2](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Task-2-:-Flow-Book2Hand)
 
-[Task 3](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Task-3-:-Work-Process-and-Branch)
+* [Task 3](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Task-3-:-Work-Process-and-Branch)
 
 
