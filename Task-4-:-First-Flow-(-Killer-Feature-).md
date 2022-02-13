@@ -34,6 +34,7 @@
 ![confirmdelete](https://cdn.discordapp.com/attachments/941337231975673876/942444784121958461/unknown.png)
 ### Addbook page
 ![addbook](https://cdn.discordapp.com/attachments/941337231975673876/942445374327631882/unknown.png)
+
 * เมื่อผู้ใช้กดเพิ่มสินค้านั้นก็จะมายังหน้านี้จะเป็น input ข้อมูลหนังสือ ได้แก่ ชื่อหนังสือ รายละเอียดหนังสือ ชนิดหนังสือ หมวดหมู่หนังสือ ราคาหนังสือ และรูปภาพ
 * เมื่อใส่ข้อมูลเสร็จสิ้น
 ### Editbook page
