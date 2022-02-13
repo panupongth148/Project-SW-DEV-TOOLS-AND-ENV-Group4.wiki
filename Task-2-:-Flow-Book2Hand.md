@@ -37,8 +37,7 @@ Book2Hand นั้นเป็นเว็บแอปพลิเคชั่�
 ![Acceptance tests](https://cdn.discordapp.com/attachments/930023382894915657/934768577356124220/unknown.png?width=1440&height=256)
 
 
-# Technical
-แอพลิเคชั่น Book2Hand มี Feature หลักๆดังนี้
+แอพลิเคชั่น Book2Hand มี Feature ซึ่งจะมี User Flow UI flow technical อยู่ตาม link ด้านล่าง
  - [Feature : นำหนังสือลงตะกร้า](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/BuyBook)
  - [Feature : จัดการหนังสือ](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/EditBook)
  - [Feature : ค้นหาหนังสือ](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/FindBook)
