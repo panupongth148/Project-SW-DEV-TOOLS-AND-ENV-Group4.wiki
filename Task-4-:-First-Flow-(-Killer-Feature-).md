@@ -2,17 +2,20 @@
 ![UserFlowEditBook](https://cdn.discordapp.com/attachments/936973271646220378/936995070081638400/unknown.png)
 ประกอบด้วยหน้าต่าง ๆ ดังนี้
 
-## 1. Login
-ผู้ใช้ทำการเข้าสู่ระบบเพื่อใช้งานส่วนต่าง ๆ ของหน้าเว็บไซต์
+## 1. Login Page
+> ผู้ใช้ทำการเข้าสู่ระบบเพื่อจะรับสิทธิ์ในการเข้าใช้งานส่วนต่าง ๆ ของหน้าเว็บไซต์ได้
 
 ## 2. Main Page
-หน้าหลักของเว็บไซต์ซึ่งประกอบไปด้วยโลโก้ แถบของเมนู ส่วนของรายการโปรโมชั่นต่าง ๆ
+> หน้าหลักของเว็บไซต์ซึ่งประกอบไปด้วยโลโก้ แถบของเมนู ส่วนของรายการโปรโมชั่นต่าง ๆ และแสดงส่วนของรายการหนังสือแนะนำ
 
-## 3.Shop
-หน้าร้านค้าซึ่งเป็นหน้าที่แสดงรายการหนังสือที่ร้านค้านั้น ๆ ลงขาย โดยเจ้าของร้านจะสามารถ เพิ่ม ลบ และแก้ไขหนังสือในร้านได้
+## 3. Manage Book Page
+> หน้าซึ่งเป็นหน้าที่แสดงรายการหนังสือที่ร้านค้านั้น ๆ ลงขาย โดยเจ้าของร้านจะสามารถจัดการหนังสือได้โดย เพิ่ม และแก้ไข โดยหากทำการกดเพิ่มหนังสือ จะไปที่ Add Book Page และหากทำการกดแก้ไขหนังสือ จะไปที่ Edit Book Page แล้วจึงสามารถลบและแก้ไขได้
 
-## 4.Book Edit
-ผู้ขายสามารถทำการลบหรือแก้ไขข้อมูลของหนังสือเล่มที่เลือกได้
+## 4. Edit Book Page
+> ผู้ขายสามารถทำการแก้ไขข้อมูล รายละเอียด และรูปภาพของหนังสือ หรือถ้าไม่ต้องการลงขายหนังสือเล่มนั้นแล้วก็สามารถทำการลบหนังสือเล่มนั้นออกจากร้านได้
+
+## 5. Add Book Page
+> ผู้ขายสามารถทำการเพิ่มหนังสือ โดย กรอกข้อมูลรายละเอียดต่าง ๆ ของหนังสือ ใส่รูปภาพของหนังสือ และหลังจากนั้นทำการกดเพิ่มหนังสือได้
 
 ## UI Flow
 ### Home Page
@@ -42,17 +45,8 @@
 
 * [vedio](https://www.youtube.com/watch?v=kl_6Hr_fWUQ)
 
-## Deployment
+## Coding With Team
 
-
-  [Book2Hand](https://book2hand-2b910.web.app/)
-* * *
-### Firebase Hosting
-![firebase logo](https://miro.medium.com/max/1200/1*5n0uJ3CTF8MiKJJhNkNJMA.png)\
-Firebase Hosting เป็นบริการ Web Hosting ที่ให้พื้นที่ฟรี 10GB และ data transfer 10GB ต่อเดือน รองรับการพัฒนาเว็บไซต์ทั้งแบบ Static และ Dynamic ซึ่งมีจุดเด่นที่ความรวดเร็ว ปลอดภัย และเชื่อถือได้
-**ข้อดี ของ firebase hosting **
- * ผู้ใช้สามารถเข้าถึง Content ได้รวดเร็ว
-* Firebase Hosting ให้ SSL มาพร้อมใช้งาน ไม่ต้องตั้งค่าอะไรทั้งนั้น และฟรี
-* จะทำเว็บที่เป็น Static หรือ Dynamic  ก็ได้
-*  เชื่อมต่อบริการอื่นๆใน Firebase ได้
-* customer domain
+* [Commit message](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4#%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%81%E0%B8%B3%E0%B8%AB%E0%B8%99%E0%B8%94-commit-message)
+* [Branch Strategy](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Task-3-:-Work-Process-and-Branch#feature-branch-strategy)
+* [Workflow](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Task-3-:-Work-Process-and-Branch#workflow)
