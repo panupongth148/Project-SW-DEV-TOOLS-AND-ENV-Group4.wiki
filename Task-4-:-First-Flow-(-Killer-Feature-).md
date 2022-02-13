@@ -39,7 +39,7 @@
 * เมื่อใส่ข้อมูลเสร็จสิ้น
 ### Editbook page
 ![edit](https://cdn.discordapp.com/attachments/941337231975673876/942463704866381884/unknown.png)
-*เมื่อผู้ใช้กดปุ่มแก้ไขของหนังสือนั้นๆ ก็จะนำมาสู่หน้าแก้ไขซึ่งมีข้อมูลของ หนังสือนนั้นอยู่
+* เมื่อผู้ใช้กดปุ่มแก้ไขของหนังสือนั้นๆ ก็จะนำมาสู่หน้าแก้ไขซึ่งมีข้อมูลของ หนังสือนั้นอยู่
 * เมื่อผู้ใช้ทำการแก้ไขแล้วกดยืนยันจะเป็นการบันทึกข้อมูล
 ## acceptance task
  * [acceptance test](https://docs.google.com/spreadsheets/d/1d7AvdnV9hDIRJLwrzE1uoXifmAzCZJBFnNTalwbhJrA/edit?fbclid=IwAR3ktpHRet4iCkeEuB-Omha_dXzbzhBuyWVLu9_aXws5AV_NvT85E-Gbc_A#gid=83336244)
