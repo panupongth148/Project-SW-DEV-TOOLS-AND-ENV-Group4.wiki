@@ -37,7 +37,7 @@
 * เมื่อผู้ใช้กดเพิ่มสินค้านั้นก็จะมายังหน้านี้จะเป็น input ข้อมูลหนังสือ ได้แก่ ชื่อหนังสือ รายละเอียดหนังสือ ชนิดหนังสือ หมวดหมู่หนังสือ ราคาหนังสือ และรูปภาพ
 * เมื่อใส่ข้อมูลเสร็จสิ้น
 ## acceptance task
-[acceptance test](https://docs.google.com/spreadsheets/d/1d7AvdnV9hDIRJLwrzE1uoXifmAzCZJBFnNTalwbhJrA/edit?fbclid=IwAR3ktpHRet4iCkeEuB-Omha_dXzbzhBuyWVLu9_aXws5AV_NvT85E-Gbc_A#gid=83336244)
+ * [acceptance test](https://docs.google.com/spreadsheets/d/1d7AvdnV9hDIRJLwrzE1uoXifmAzCZJBFnNTalwbhJrA/edit?fbclid=IwAR3ktpHRet4iCkeEuB-Omha_dXzbzhBuyWVLu9_aXws5AV_NvT85E-Gbc_A#gid=83336244)
 ## List of Task
 
 * [Trello Menegebook feture task](https://trello.com/invite/b/EIkvwtsg/a9693fd19f79517699bef8397897048f/manage-book-feature)
@@ -48,7 +48,7 @@
 ## Deployment
 
 
-  [Book2Hand](https://book2hand-2b910.web.app/)
+ * [Book2Hand](https://book2hand-2b910.web.app/)
 * * *
 ### Firebase Hosting
 ![firebase logo](https://miro.medium.com/max/1200/1*5n0uJ3CTF8MiKJJhNkNJMA.png)\
