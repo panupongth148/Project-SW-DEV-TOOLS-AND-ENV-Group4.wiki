@@ -2,6 +2,7 @@
 **Member**
 
 [Member](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Member)
+[our Trello](https://trello.com/invite/b/MolSiWQj/bfb6f77bdb71bd97c59131e08340a069/task-board)
 
 ## Assignments
 [Task 1](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Task-1-:--Compare-Project-Management-tools)
