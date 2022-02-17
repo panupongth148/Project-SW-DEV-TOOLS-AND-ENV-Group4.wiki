@@ -1,8 +1,7 @@
-
 # Flow ของ Book 2 Hand
-Book2Hand นั้นเป็นเว็บแอปพลิเคชั่นที่เกิดจากการที่มีเพื่อนร่วมกลุ่มนั้นมีหนังสือที่อ่านแล้วเยอะเกินไป และต้องการที่จะนำมาหารายได้แต่การนำไปลงขายเว็บไซต์ขายของออนไลน์ทั่วไปนั้นขายได้ยากเนื่องจากมีชนิดของสินค้าที่หลากหลาย เราจึงได้มีริเริ่มแนวคิดที่จะขายหนังสือ เพราะจากการสำรวจ มักจะมีหนังสือที่ไม่ได้อ่านต่อกันเกือบทุกคน จึงได้ริเริ่มทำเว็บแอปพลิเคชั่น Book2hand ซึ่งเป็นเว็บแอปพลิเคชั่นขายหนังสือโดยเฉพาะ
+> Book2Hand นั้นเป็นเว็บแอปพลิเคชั่นที่เกิดจากการที่มีเพื่อนร่วมกลุ่มนั้นมีหนังสือที่อ่านแล้วเยอะเกินไป และต้องการที่จะนำมาหารายได้แต่การนำไปลงขายเว็บไซต์ขายของออนไลน์ทั่วไปนั้นขายได้ยากเนื่องจากมีชนิดของสินค้าที่หลากหลาย เราจึงได้มีริเริ่มแนวคิดที่จะขายหนังสือ เพราะจากการสำรวจ มักจะมีหนังสือที่ไม่ได้อ่านต่อกันเกือบทุกคน จึงได้ริเริ่มทำเว็บแอปพลิเคชั่น Book2hand ซึ่งเป็นเว็บแอปพลิเคชั่นขายหนังสือโดยเฉพาะ
 
-## หน้าทั้งหมดประกอบด้วยหน้าต่าง ๆ ดังนี้
+หน้าทั้งหมดประกอบด้วยหน้าต่าง ๆ ดังนี้
 
 ### 1. Login Page
 > ผู้ใช้ทำการเข้าสู่ระบบเพื่อจะรับสิทธิ์ในการเข้าใช้งานส่วนต่าง ๆ ของหน้าเว็บไซต์ได้
@@ -34,21 +33,18 @@ Book2Hand นั้นเป็นเว็บแอปพลิเคชั่�
 ### 8. User's Data Edit Page
 > ผู้ใช้สามารถแก้ไขข้อมูลส่วนตัว เช่น ชื่อ เบอร์โทรศัพท์ ที่อยู่ของผู้ใช้ได้
 
-
 # หน้า UI ทั้งหมด
 ![UIFlow](https://cdn.discordapp.com/attachments/930023382894915657/934780081514110986/unknown.png)
 
-# Acceptance tests
-![Acceptance tests](https://cdn.discordapp.com/attachments/930023382894915657/934768577356124220/unknown.png?width=1440&height=256)
-
+# Flows
 
 แอพลิเคชั่น Book2Hand มี Feature ซึ่งจะมี User Flow UI flow technical อยู่ตาม link ด้านล่าง
- - [Feature : นำหนังสือลงตะกร้า](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/BuyBook)
- - [Feature : จัดการหนังสือ](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/EditBook)
- - [Feature : ค้นหาหนังสือ](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/FindBook)
- - [Feature : จัดการตะกร้าสินค้า](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/EditCart)
- - [Feature : ชำระเงิน](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Payment)
- - [Feature : แก้ไขข้อมูลส่วนตัว](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/EditInfo)
- - [Feature : รีวิว](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Review)
+ - Flow 1 : [Feature : นำหนังสือลงตะกร้า](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Feature--%E0%B8%99%E0%B8%B3%E0%B8%AB%E0%B8%99%E0%B8%B1%E0%B8%87%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B8%A5%E0%B8%87%E0%B8%95%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%A3%E0%B9%89%E0%B8%B2)
+ - Flow 2 : [Feature : จัดการหนังสือ](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Feature-%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AB%E0%B8%99%E0%B8%B1%E0%B8%87%E0%B8%AA%E0%B8%B7%E0%B8%AD)
+ - Flow 3 : [Feature : ค้นหาหนังสือ](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Feature--%E0%B8%84%E0%B9%89%E0%B8%99%E0%B8%AB%E0%B8%B2%E0%B8%AB%E0%B8%99%E0%B8%B1%E0%B8%87%E0%B8%AA%E0%B8%B7%E0%B8%AD)
+ - Flow 4 : [Feature : จัดการตะกร้าสินค้า](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Feature--%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%95%E0%B8%B0%E0%B8%81%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%AA%E0%B8%B4%E0%B8%99%E0%B8%84%E0%B9%89%E0%B8%B2)
+ - Flow 5 : [Feature : ชำระเงิน](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/feature--%E0%B8%8A%E0%B9%8D%E0%B8%B2%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%87%E0%B8%B4%E0%B8%99)
+ - Flow 6 : [Feature : แก้ไขข้อมูลส่วนตัว](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Feature-%E0%B9%81%E0%B8%81%E0%B9%89%E0%B9%84%E0%B8%82%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B9%88%E0%B8%A7%E0%B8%99%E0%B8%95%E0%B8%B1%E0%B8%A7)
+ - Flow 7 : [Feature : รีวิว](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Feature--%E0%B8%A3%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%A7)
 
 [Back to Home](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki)
