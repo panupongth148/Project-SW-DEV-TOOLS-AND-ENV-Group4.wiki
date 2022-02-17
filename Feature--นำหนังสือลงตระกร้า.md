@@ -1,6 +1,4 @@
-# Feature  นำหนังสือลงตระกร้า
-
-## User Flow
+# User Flow
 
 ![UserFlowBuyBook](https://cdn.discordapp.com/attachments/936973271646220378/936992623690924082/unknown.png)
 
@@ -25,13 +23,14 @@
 เป็นหน้าที่จะแสดงรายละเอียดสินค้าที่ออเดอร์ที่ลูกค้าชำระเงิน
 
 
-## UI Flow
+# UI Flow
 
 ![buybuukIU](https://cdn.discordapp.com/attachments/936973271646220378/936973998355525733/unknown.png)
 
-## Acceptance test
+# Acceptance test
 [ลิงค์สำหรับ Acceptance test ของ feature นำหนังสือลงตะกร้า](https://docs.google.com/spreadsheets/d/1d7AvdnV9hDIRJLwrzE1uoXifmAzCZJBFnNTalwbhJrA/edit?fbclid=IwAR3ktpHRet4iCkeEuB-Omha_dXzbzhBuyWVLu9_aXws5AV_NvT85E-Gbc_A#gid=83336244)
 
+# Technical
 
 ## Frontend
 
@@ -45,7 +44,6 @@ API DESIGN
 REQUEST
 RESPONSE
 ```
-
 
 ## Database
 ![DataBuy](https://cdn.discordapp.com/attachments/936973271646220378/937339806202089512/unknown.png)
