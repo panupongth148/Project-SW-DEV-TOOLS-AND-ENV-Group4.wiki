@@ -3,19 +3,19 @@
 ประกอบด้วยหน้าต่าง ๆ ดังนี้
 
 ### 1. Login
-> ผู้ใช้ทำการเข้าสู่ระบบเพื่อใช้งานส่วนต่าง ๆ ของหน้าเว็บไซต์
+> ผู้ใช้ทำการเข้าสู่ระบบเพื่อจะรับสิทธิ์ในการเข้าใช้งานส่วนต่าง ๆ ของหน้าเว็บไซต์ได้
 
 ### 2. Main Page
-> หน้าหลักของเว็บไซต์ซึ่งประกอบไปด้วยโลโก้ แถบของเมนู ส่วนของรายการโปรโมชั่นต่าง ๆ
+> หน้าหลักของเว็บไซต์ซึ่งประกอบไปด้วยโลโก้ แถบของเมนู ส่วนของรายการโปรโมชั่นต่าง ๆ และแสดงส่วนของรายการหนังสือแนะนำ
 
-### 3. Find Book
+### 3. Find Book Page
 > ผู้ซื้อสามารถใส่ชื่อหนังสือเพื่อค้นหาหนังสือที่ต้องการได้
 
-### 4. Book Info
+### 4. Book Info Page
 > แสดงรายละเอียดของหนังสือหนึ่งเล่มที่เลือก ได้แก่ รูปภาพ ชื่อ คำอธิบาย ราคา และจำนวนของหนังสือ
 
 # Acceptance test
-[ลิงค์สำหรับ Acceptance test ของ feature ค้นหาหนังสือ](https://docs.google.com/spreadsheets/d/1d7AvdnV9hDIRJLwrzE1uoXifmAzCZJBFnNTalwbhJrA/edit?fbclid=IwAR3ktpHRet4iCkeEuB-Omha_dXzbzhBuyWVLu9_aXws5AV_NvT85E-Gbc_A#gid=932459153)
+* [ลิงค์สำหรับ Acceptance test ของ feature ค้นหาหนังสือ](https://docs.google.com/spreadsheets/d/1d7AvdnV9hDIRJLwrzE1uoXifmAzCZJBFnNTalwbhJrA/edit?fbclid=IwAR3ktpHRet4iCkeEuB-Omha_dXzbzhBuyWVLu9_aXws5AV_NvT85E-Gbc_A#gid=932459153)
 
 # Technical
 
