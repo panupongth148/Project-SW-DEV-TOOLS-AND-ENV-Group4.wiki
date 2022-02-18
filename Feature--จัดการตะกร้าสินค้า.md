@@ -23,6 +23,24 @@
 
 ### Backend
 ![BackEditCart](https://cdn.discordapp.com/attachments/936973271646220378/936992153144533092/unknown.png)
+#### API DESIGN
+- Add To Cart
+```
+post /cart/addbook/:id
+Request body:
+
+{
+    "_id":"object(id)",
+    "book_name":"book name",
+    "book_price":100,
+    "book_count":1
+}
+Response Status 200:
+
+{
+  "success": true
+}
+```
 
 ### Database
 ![DataEditCart](https://cdn.discordapp.com/attachments/930023382894915657/937326843558768660/unknown.png)
