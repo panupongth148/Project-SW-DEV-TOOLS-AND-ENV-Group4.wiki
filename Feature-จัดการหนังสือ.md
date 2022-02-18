@@ -29,6 +29,11 @@
 ### Backend
 ![BackEdit](https://cdn.discordapp.com/attachments/936973271646220378/936989089620705290/unknown.png)
 
+API Design
+- getBookFromStore api
+```
+```
+
 ### Database
 ![DataEditBook](https://cdn.discordapp.com/attachments/936973271646220378/937340476149870622/unknown.png)
 
