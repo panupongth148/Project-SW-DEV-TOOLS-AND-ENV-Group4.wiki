@@ -44,8 +44,22 @@
 * API DESIGN
 > PUT NEW BOOK
 ```
-REQUEST
-RESPONSE
+Request body:
+
+{
+    "bookName":"",
+    "bookPrice":"",
+    "bookType":"",
+    "bookCount":"",
+    "bookDescription":"",
+    "bookCategory":"",
+    "bookImage":"",
+}
+Response Status 200:
+
+{
+  "success": true
+}
 ```
 
 ### Database
