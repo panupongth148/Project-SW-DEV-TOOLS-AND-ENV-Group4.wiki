@@ -32,6 +32,25 @@
 API Design
 - getBookFromStore api
 ```
+GET /store/managebook/:id
+Response Status 200:
+{
+    "id":"object(id),
+    "id":"object(id),
+    "id":"object(id),
+    "id":"object(id),
+    "id":"object(id),
+    "id":"object(id),
+}
+```
+- createBook api
+```
+```
+- deleteBook api
+```
+```
+- editBook api
+```
 ```
 
 ### Database
