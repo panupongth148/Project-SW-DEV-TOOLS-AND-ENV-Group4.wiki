@@ -70,7 +70,6 @@ Response Status 200:
 - deleteBook api
 ```
 DELETE /book/delete/:id
-Request
 
 Response Status 200:
 
