@@ -42,19 +42,13 @@
 ### Backend
 ![backbuy](https://camo.githubusercontent.com/9df6f056e01110d3003985efd18d3d7b0e4f35b97e2f1b6f34f912d9791c1ce4/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3933363937333237313634363232303337382f3933373336313235373939393234353331322f756e6b6e6f776e2e706e67)
 #### API DESIGN
-- create Add To Cart
+- Add To Cart
 ```
 post /cart/addbook/:id
 Request body:
 
 {
-    "bookName":"",
-    "bookPrice":"",
-    "bookType":"",
-    "bookCount":"",
-    "bookDescription":"",
-    "bookCategory":"",
-    "bookImage":"",
+    "id":"object(id)",
 }
 Response Status 200:
 
