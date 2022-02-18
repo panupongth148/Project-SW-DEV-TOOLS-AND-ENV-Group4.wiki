@@ -48,7 +48,10 @@ post /cart/addbook/:id
 Request body:
 
 {
-    "id":"object(id)",
+    "_id":"object(id)",
+    "book_name":"book name",
+    "book_price":100,
+    "book_count":1
 }
 Response Status 200:
 
