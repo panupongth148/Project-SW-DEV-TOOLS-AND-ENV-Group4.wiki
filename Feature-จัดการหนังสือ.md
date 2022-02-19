@@ -79,6 +79,24 @@ Response Status 200:
 ```
 - editBook api
 ```
+PUT /book/create/:id
+Request body:
+{
+    "_id":object(id),
+    "book_name":"book name",
+    "book_type":"science fiction",
+    "book_count":25,
+    "book_price":150.00,
+    "book_description":"book description",
+    "book_category":"science fiction",
+    "book_recommend":0
+    "images":"https://media.istockphoto.com/vectors/01open-book-and-creative-paper-airplanes-teamwork-paper-art-style-vector-id1189849703?k=20&m=1189849703&s=612x612&w=0&h=ViTOSts22Be3PJY0HD_2dLSF31VE5BgD0Sm7ZB96DQ8="
+}
+Response Status 200:
+
+{
+  "success": true
+}
 ```
 
 ### Database
