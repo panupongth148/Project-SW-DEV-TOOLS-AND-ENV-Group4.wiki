@@ -49,9 +49,9 @@ Response Status 200:
 }
 ```
 
-- getPayment api
+- EditUser api
 ```
-GET /cart/get/:id
+PUT /cart/get/:id
 Response Status 200:
 {
     "_id":object(id),
