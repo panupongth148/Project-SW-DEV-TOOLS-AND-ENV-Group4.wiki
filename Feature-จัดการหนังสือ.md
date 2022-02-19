@@ -79,7 +79,7 @@ Response Status 200:
 ```
 - editBook api
 ```
-PUT /book/create/:id
+PUT /book/editbook
 Request body:
 {
     "_id":object(id),
