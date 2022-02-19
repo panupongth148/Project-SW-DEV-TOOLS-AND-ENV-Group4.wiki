@@ -32,16 +32,21 @@
 ### Backend
 ![BackendEditInfo](https://cdn.discordapp.com/attachments/932275508085923840/937013728073883648/unknown.png)
 #### API DESIGN
-- Payment api
+- EditUser api
 ```
-POST /cart/payment
+PUT /user/edit/:id
 Request body:
 {
     "_id":object(id),
-    "amount":5000.00,
-    "account_id":"accountid",
-    "carts":{"bookname1", "bookname2", "bookname3"},
-    "bill":"bill description"
+    "username":"username",
+    "password":"password",
+    "firstname":"name",
+    "lastname":"lastname",
+    "email":"email@email.com",
+    "phonenumber":1234567890,
+    "addresses":{"city", "state", "country", 11000},
+    "token":"token"
+    "type":"type"
 }
 Response Status 200:
 {
@@ -49,16 +54,21 @@ Response Status 200:
 }
 ```
 
-- EditUser api
+- GetUser api
 ```
-PUT /cart/get/:id
+Get /user/:id
 Response Status 200:
 {
     "_id":object(id),
-    "amount":5000.00,
-    "account_id":"accountid",
-    "carts":{"bookname1", "bookname2", "bookname3"},
-    "bill":"bill description"
+    "username":"username",
+    "password":"password",
+    "firstname":"name",
+    "lastname":"lastname",
+    "email":"email@email.com",
+    "phonenumber":1234567890,
+    "addresses":{"city", "state", "country", 11000},
+    "token":"token"
+    "type":"type"
 }
 ```
 
