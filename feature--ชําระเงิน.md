@@ -29,7 +29,7 @@
 ### Backend
 ![BackSell](https://cdn.discordapp.com/attachments/936973271646220378/936997552744693810/unknown.png)
 #### API DESIGN
-- Add To Cart
+- Payment
 ```
 POST /cart/payment
 Request body:
