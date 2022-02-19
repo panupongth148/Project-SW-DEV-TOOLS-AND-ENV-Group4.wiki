@@ -44,7 +44,7 @@
 #### API DESIGN
 - Add To Cart
 ```
-post /cart/addbook/:id
+POST /cart/addbook/:id
 Request body:
 
 {
