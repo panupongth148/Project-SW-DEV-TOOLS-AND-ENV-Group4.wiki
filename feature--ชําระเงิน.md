@@ -29,7 +29,7 @@
 ### Backend
 ![BackSell](https://cdn.discordapp.com/attachments/936973271646220378/936997552744693810/unknown.png)
 #### API DESIGN
-- Payment
+- Payment api
 ```
 POST /cart/payment
 Request body:
@@ -44,6 +44,19 @@ Response Status 200:
 
 {
   "success": true
+}
+```
+
+- getPayment api
+```
+GET /cart/payment
+Request body:
+
+{
+    "amount":5000.00,
+    "account_id":"",
+    "carts":{"bookname1", "bookname2", "bookname3"},
+    "bill":""
 }
 ```
 
