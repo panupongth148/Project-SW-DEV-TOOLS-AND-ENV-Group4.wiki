@@ -28,6 +28,24 @@
 
 ### Backend
 ![BackSell](https://cdn.discordapp.com/attachments/936973271646220378/936997552744693810/unknown.png)
+#### API DESIGN
+- Add To Cart
+```
+POST /cart/payment
+Request body:
+
+{
+    "_id":"object(id)",
+    "book_name":"book name",
+    "book_price":100,
+    "book_count":1
+}
+Response Status 200:
+
+{
+  "success": true
+}
+```
 
 ### Database
 ![DataPayment](https://cdn.discordapp.com/attachments/936973271646220378/937341443951976478/unknown.png)
