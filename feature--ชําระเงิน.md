@@ -35,10 +35,10 @@ POST /cart/payment
 Request body:
 
 {
-    "_id":"object(id)",
-    "book_name":"book name",
-    "book_price":100,
-    "book_count":1
+    "amount":5000.00,
+    "account_id":"",
+    "carts":{"bookname1", "bookname2", "bookname3"},
+    "bill":""
 }
 Response Status 200:
 
