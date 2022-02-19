@@ -33,7 +33,6 @@
 ```
 POST /cart/payment
 Request body:
-
 {
     "amount":5000.00,
     "account_id":"",
@@ -41,7 +40,6 @@ Request body:
     "bill":""
 }
 Response Status 200:
-
 {
   "success": true
 }
@@ -49,9 +47,8 @@ Response Status 200:
 
 - getPayment api
 ```
-GET /cart/payment
-Request body:
-
+GET /cart/get/:id
+Response Status 200:
 {
     "amount":5000.00,
     "account_id":"",
