@@ -31,6 +31,36 @@
 
 ### Backend
 ![BackendEditInfo](https://cdn.discordapp.com/attachments/932275508085923840/937013728073883648/unknown.png)
+#### API DESIGN
+- Payment api
+```
+POST /cart/payment
+Request body:
+{
+    "_id":object(id),
+    "amount":5000.00,
+    "account_id":"accountid",
+    "carts":{"bookname1", "bookname2", "bookname3"},
+    "bill":"bill description"
+}
+Response Status 200:
+{
+  "success": true
+}
+```
+
+- getPayment api
+```
+GET /cart/get/:id
+Response Status 200:
+{
+    "_id":object(id),
+    "amount":5000.00,
+    "account_id":"accountid",
+    "carts":{"bookname1", "bookname2", "bookname3"},
+    "bill":"bill description"
+}
+```
 
 ### Database
 ![EditInfo](https://cdn.discordapp.com/attachments/936973271646220378/937341757803360336/unknown.png)
