@@ -28,6 +28,30 @@
 
 ### Backend
 ![BackendReview](https://cdn.discordapp.com/attachments/932275508085923840/937017533637197844/unknown.png)
+#### API DESIGN
+- Review api
+```
+POST /store/:id/review/add
+Request body:
+{
+    "review":0,
+    "comment":"comment"
+}
+Response Status 200:
+{
+  "success": true
+}
+```
+
+- GetReview api
+```
+GET /store/:id/review
+Response Status 200:
+{
+    "review":0,
+    "comment":"comment"
+}
+```
 
 ### Database
 ![DataReview](https://cdn.discordapp.com/attachments/936973271646220378/937342012213051392/unknown.png)
