@@ -54,7 +54,6 @@ Response Status 200:
     "_id":object(id),
     "amount":5000.00,
     "account_id":"41298",
-    "account_id":"",
     "carts":{"bookname1", "bookname2", "bookname3"},
     "bill":""
 }
