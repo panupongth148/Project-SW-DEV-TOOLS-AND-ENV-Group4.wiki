@@ -56,7 +56,7 @@ Response Status 200:
 
 - GetUser api
 ```
-Get /user/:id
+GET /user/:id
 Response Status 200:
 {
     "_id":object(id),
