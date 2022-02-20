@@ -49,6 +49,8 @@
 
  * [acceptance test](https://docs.google.com/spreadsheets/d/1d7AvdnV9hDIRJLwrzE1uoXifmAzCZJBFnNTalwbhJrA/edit?fbclid=IwAR3ktpHRet4iCkeEuB-Omha_dXzbzhBuyWVLu9_aXws5AV_NvT85E-Gbc_A#gid=1137086472)
 
+* [Vedio Acceptance test](https://www.youtube.com/watch?v=eMZkzZPQi4M)
+
 ## List of Task
 
 * [Trello Menegebook feture task](https://trello.com/invite/b/EIkvwtsg/a9693fd19f79517699bef8397897048f/manage-book-feature)
