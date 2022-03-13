@@ -8,7 +8,7 @@
     * Backend: mocha
 - End-to-End Test
     * Frontend: cypress
-    * Backend: mocha
+    * Backend: cypress
 
 ## Unit Test
 - Frontend
