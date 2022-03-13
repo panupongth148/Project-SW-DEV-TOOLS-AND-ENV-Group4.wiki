@@ -4,11 +4,12 @@
     * Frontend: 
     * Backend:
 - Component Test
-Frontend: 
-Backend:
+    * Frontend: 
+    * Backend:
 - End-to-End Test
-Frontend: 
-Backend:
+    * Frontend: 
+    * Backend:
+
 ## Unit Test
 - Frontend
 
