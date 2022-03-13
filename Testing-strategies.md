@@ -2,10 +2,10 @@
 ## Tool ที่ใช้
 - Unit Test
     * Frontend: cypress
-    * Backend: mocha
+    * Backend: mocha & chai
 - Component Test
     * Frontend: cypress
-    * Backend: mocha
+    * Backend: mocha & chai
 - End-to-End Test
     * Frontend: cypress
     * Backend: cypress
