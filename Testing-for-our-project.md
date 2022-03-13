@@ -1,5 +1,5 @@
-- [Unit test](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Testing-for-our-project#unit-test)
-- [Component test](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Testing-for-our-project#component-test)
+- [Unit test](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Testing-for-our-project#unit-test) (not complete)
+- [Component test](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Testing-for-our-project#component-test) (not complete)
 - [End-to-end test](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Testing-for-our-project#end-to-end-test)
 
 ## Unit test
