@@ -1,4 +1,4 @@
-> Jenkins เป็น Software (Tool) ตัวนึงที่เอามาใช้ทำ CI/CD (Continuous Integration/Continuous Delivery) เพื่อให้เราสามารถที่จะผลิตและส่งมอบ Software ไปยังผู้ใช้ได้อย่างต่อเนื่อง เกิดความราบรื่น และลดต้นทุนด้านเวลาในระหว่างการพัฒนา Software โดยอาศัยหลักการของ Automation คือ การทำทุกอย่างให้เป็นไปอย่างอัตโนมัติ
+![pipeback](https://cdn.discordapp.com/attachments/936973271646220378/955123476551843970/unknown.png)> Jenkins เป็น Software (Tool) ตัวนึงที่เอามาใช้ทำ CI/CD (Continuous Integration/Continuous Delivery) เพื่อให้เราสามารถที่จะผลิตและส่งมอบ Software ไปยังผู้ใช้ได้อย่างต่อเนื่อง เกิดความราบรื่น และลดต้นทุนด้านเวลาในระหว่างการพัฒนา Software โดยอาศัยหลักการของ Automation คือ การทำทุกอย่างให้เป็นไปอย่างอัตโนมัติ
 
 - [Frontend](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Design-Pipeline#frontend)
 - [Backend](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Design-Pipeline#backend)
@@ -80,9 +80,9 @@ stage('E2E test') {
 ## Backend
 > Pipeline Backend
 
-![PipelineBackend](
+
 ![image](https://cdn.discordapp.com/attachments/936973271646220378/955123476551843970/unknown.png)
-)
+
 
 ### Pull Code
 * Stage 1 : ทำการ Pull Code มาจาก Branch Main ของ Repository
