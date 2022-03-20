@@ -15,7 +15,7 @@
 
 * [Task 5](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Task-5-:-Project-structure-and-Testing)
 
-* [Task 6](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Task-6-:-Design-Pipeline)
+* [Task 6](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Task-6-:-Pipeline)
 
 
 
