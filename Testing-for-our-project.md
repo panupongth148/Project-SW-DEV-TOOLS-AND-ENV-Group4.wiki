@@ -43,19 +43,13 @@ npm run serve
 ***
 
 ## End-to-end test
-1. เปิด Terminal ขึ้นมาและทำการเริ่มการทำงานของ Frontend โดยใช้คำสั่ง
+1. เปิด Terminal ขึ้นมาแล้วเริ่มต้นการทดสอบ End-to-end โดยใช้คำสั่ง
 ```
 git clone https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4.git
 cd Project-SW-DEV-TOOLS-AND-ENV-Group4
 cd frontend
-npm run serve
-```
-2. เปิด Terminal ใหม่ขึ้นมาแล้วเริ่มต้นการทดสอบ End-to-end โดยใช้คำสั่ง
-```
-cd Project-SW-DEV-TOOLS-AND-ENV-Group4
-cd frontend
 npm run cypress:open
 ```
-3. เมื่อหน้า cypress เปิดขึ้นมาจะสังเกตเห็นไฟล์ `e2e.spec.js`
-4. กดไฟล์ `e2e.spec.js` แล้วจะเปิดหน้าต่างเบราเซอร์ขึ้นมาและเริ่มการทดสอบ
-5. รอจนการทดสอบเสร็จสิ้น และบันทึกผลการทดสอบ
+2. เมื่อหน้า cypress เปิดขึ้นมาจะสังเกตเห็นไฟล์ `e2e.spec.js`
+3. กดไฟล์ `e2e.spec.js` แล้วจะเปิดหน้าต่างเบราเซอร์ขึ้นมาและเริ่มการทดสอบ
+4. รอจนการทดสอบเสร็จสิ้น และบันทึกผลการทดสอบ
