@@ -80,7 +80,9 @@ stage('E2E test') {
 ## Backend
 > Pipeline Backend
 
-![PipelineBackend](https://cdn.discordapp.com/attachments/936973271646220378/955082987609927700/unknown.png)
+![PipelineBackend](
+![image](https://cdn.discordapp.com/attachments/936973271646220378/955123476551843970/unknown.png)
+)
 
 ### Pull Code
 * Stage 1 : ทำการ Pull Code มาจาก Branch Main ของ Repository
