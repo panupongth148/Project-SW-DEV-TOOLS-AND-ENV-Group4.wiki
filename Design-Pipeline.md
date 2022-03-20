@@ -1,3 +1,5 @@
+- [Frontend](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Design-Pipeline#frontend)
+- [Backend](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Design-Pipeline#backend)
 
 ## Frontend
 > Pipeline Frontend
