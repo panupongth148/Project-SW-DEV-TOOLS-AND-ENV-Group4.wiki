@@ -15,6 +15,12 @@
 ```
 * 
 
+### Unit Test
+```
+
+```
+* 
+
 ### Component Test
 ```
 
@@ -22,9 +28,6 @@
 * 
 
 ### Deploy
-* 
-
-### Connect Backend
 * 
 
 ### End-to-End Test
@@ -61,12 +64,6 @@
 ```
 * 
 
-### Component Test
-```
-
-```
-* 
-
 ### Unit Test
 ```
 
@@ -74,12 +71,6 @@
 * 
 
 ### Component Test
-```
-
-```
-* 
-
-### Deploy
 ```
 
 ```
@@ -98,6 +89,12 @@
 * 
 
 ### Noti
+```
+
+```
+* 
+
+### Deploy
 ```
 
 ```
