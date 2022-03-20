@@ -7,12 +7,12 @@
 ## Line change และ จำนวน commit ของ Wiki
 | No. | Name | Line Change (%) | No. of Commit (%) |
 | --- | --- | --- | --- |
-| 1 | it62070023 |  |  |
-| 2 | it62070042 |  |  |
-| 3 | it62070120 |  |  |
-| 4 | maousaka |  |  |
-| 5 | panupongth148 |  |  |
-| 6 | Gnowawis |  |  |
+| 1 | it62070023 | 15% | 14% |
+| 2 | it62070042 | 22% | 8% |
+| 3 | it62070120 | 18% | 20% |
+| 4 | maousaka | 12% | 10% |
+| 5 | panupongth148 | 15% | 24% |
+| 6 | Gnowawis | 18% | 25% |
 
 ## Line change และ จำนวน commit ของ Code
 | No. | Name | Line Change (%) | No. of Commit (%) |
