@@ -48,8 +48,6 @@ npm run serve
 git clone https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4.git
 cd Project-SW-DEV-TOOLS-AND-ENV-Group4
 cd frontend
-npm run cypress:open
+npm run cypress:run
 ```
-2. เมื่อหน้า cypress เปิดขึ้นมาจะสังเกตเห็นไฟล์ `e2e.spec.js`
-3. กดไฟล์ `e2e.spec.js` แล้วจะเปิดหน้าต่างเบราเซอร์ขึ้นมาและเริ่มการทดสอบ
-4. รอจนการทดสอบเสร็จสิ้น และบันทึกผลการทดสอบ
+2. รอจนการทดสอบเสร็จสิ้น และบันทึกผลการทดสอบ
