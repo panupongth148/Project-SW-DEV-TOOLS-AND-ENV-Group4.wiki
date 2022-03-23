@@ -69,11 +69,11 @@ stage('Deploy frontend') {
 ```
 
 ### End-to-End Test
-* Stage 6 : ทำการทดสอบ End-to-End test ตัวโปรเจ็คโดยใช้คำสั่ง npm run cypress:open
+* Stage 6 : ทำการทดสอบ End-to-End test ตัวโปรเจ็คโดยใช้คำสั่ง npm run cypress:run
 ```
 stage('E2E test') {
     steps {
-        echo 'cd frontend && npm run cypress:open'
+        echo 'cd frontend && npm run cypress:run'
     }
 }
 ```
