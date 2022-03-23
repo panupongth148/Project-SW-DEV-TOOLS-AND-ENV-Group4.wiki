@@ -105,18 +105,8 @@ stage('Download dependency') {
 }
 ```
 
-### Unit Test
-* Stage 3 : ทำการทดสอบ Units test ตัวโปรเจค โดยใช้คำสั่ง npm test
-```
-stage('Run unit test') {
-    steps {
-        sh 'cd backend && npm test'
-    }
-}
-```
-
 ### Component Test
-* Stage 4 : ทำการทดสอบ Components test ตัวโปรเจค โดยใช้คำสั่ง npm test
+* Stage 3 : ทำการทดสอบ Components test ตัวโปรเจค โดยใช้คำสั่ง npm test
 ```
 stage('Run component test') {
     steps {
@@ -126,7 +116,7 @@ stage('Run component test') {
 ```
 
 ### Deploy
-* Stage 5 : ทำการ Deploy backend
+* Stage 4 : ทำการ Deploy backend
 ```
 stage('Deployment') {
     steps {
