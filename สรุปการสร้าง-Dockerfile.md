@@ -77,7 +77,7 @@ RUN npm install
 
 5.หลังจากทำการติดตั้ง Dependencies ต่าง ๆ เรียบร้อยแล้ว จะทำการคัดลอก Source code ทั้งหมดเข้าไปยังโฟลเดอร์ app
 ```
-COPY . /app
+COPY ./app
 ```
 
 6.ระบุ Port ภายใน Container ว่าจะให้ทำงานที่ Port 3000
