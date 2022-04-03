@@ -3,55 +3,54 @@
 ## Frontend
 1.
 ```
+FROM node:lts-alpine as build-stage
 ```
 
 2.
 ```
+WORKDIR /app
 ```
 
 3.
 ```
+COPY package*.json ./
 ```
 
 4.
 ```
+RUN npm install
 ```
 
 5.
 ```
+COPY . .
 ```
 
 6.
 ```
+RUN npm run build
 ```
 
 7.
 ```
+FROM nginx:stable-alpine as production-stage
 ```
 
 8.
 ```
+COPY --from=build-stage /app/dist /usr/share/nginx/html
 ```
 
 9.
 ```
+EXPOSE 8080
 ```
 
 10.
 ```
+CMD ["nginx", "-g", "daemon off;"]
 ```
 
-11.
-```
-```
-
-12.
-```
-```
-
-13.
-```
-```
 
 ## Backend
 
