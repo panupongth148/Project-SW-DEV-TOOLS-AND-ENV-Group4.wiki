@@ -15,17 +15,17 @@
 
 - [https://hub.docker.com/r/panupong148th/team-4-backend](https://hub.docker.com/r/panupong148th/team-4-backend)
 
-## สรุป Line change และ จำนวน commit ของ Wiki
+## Line change และ จำนวน commit ของ Wiki
 | No. | Name | Line Change (%) | No. of Commit (%) |
 | --- | --- | --- | --- |
-| 1 | it62070023 | % | % |
-| 2 | it62070042 | % | % |
-| 3 | it62070120 | % | % |
-| 4 | maousaka | % | % |
-| 5 | panupongth148 | % | % |
-| 6 | Gnowawis | % | % |
+| 1 | it62070023 | 19% | 15% |
+| 2 | it62070042 | 20% | 7% |
+| 3 | it62070120 | 17% | 20% |
+| 4 | maousaka | 13% | 12% |
+| 5 | panupongth148 | 14% | 23% |
+| 6 | Gnowawis | 17% | 23% |
 
-## สรุป Line change และ จำนวน commit ของ Code
+## Line change และ จำนวน commit ของ Code
 | No. | Name | Line Change (%) | No. of Commit (%) |
 | --- | --- | --- | --- |
 | 1 | it62070023 | 12.78% | 4.65% |
