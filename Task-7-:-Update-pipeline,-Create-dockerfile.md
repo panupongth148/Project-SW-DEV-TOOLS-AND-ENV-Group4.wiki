@@ -14,6 +14,7 @@
 ## Docker image
 
 - [https://hub.docker.com/r/panupong148th/team-4-backend](https://hub.docker.com/r/panupong148th/team-4-backend)
+- [https://hub.docker.com/r/panupong148th/team-4-frontend](https://hub.docker.com/r/panupong148th/team-4-frontend)
 
 ## Line change และ จำนวน commit ของ Wiki
 | No. | Name | Line Change (%) | No. of Commit (%) |
