@@ -1,56 +1,40 @@
 ## สรุปการสร้าง Dockerfile
 
 ## Frontend
-1.
+1. กำหนด base image ที่จะใช้
 ```
-FROM node:lts-alpine as build-stage
+FROM node:12.18.1-alpine
 ```
 
-2.
+2.กำหนด Working Directory เพื่อใช้เป็น Default Location ที่จะใช้คำสั่งต่าง ๆ ภายใน Dockerfile
 ```
 WORKDIR /app
 ```
 
-3.
+3. กำหนด path
 ```
-COPY package*.json ./
+ENV PATH /app/node_modules/.bin:$PATH
 ```
 
-4.
+4. คัดลอกไฟล์ทั้ง package.json เข้าไปยัง Working Directory ที่กำหนดไว้
+```
+COPY package.json /app/package.json
+```
+
+5. ติดตั้ง node module และ dependency ที่ใช้
 ```
 RUN npm install
 ```
 
-5.
+6. ติดตั้ง module vue cli
 ```
-COPY . .
-```
-
-6.
-```
-RUN npm run build
+RUN npm install @vue/cli -g
 ```
 
-7.
+7. กำหนดคำสั่งสำหรับรัน Container Image
 ```
-FROM nginx:stable-alpine as production-stage
+CMD ["npm", "run", "serve"]
 ```
-
-8.
-```
-COPY --from=build-stage /app/dist /usr/share/nginx/html
-```
-
-9.
-```
-EXPOSE 8080
-```
-
-10.
-```
-CMD ["nginx", "-g", "daemon off;"]
-```
-
 
 ## Backend
 
