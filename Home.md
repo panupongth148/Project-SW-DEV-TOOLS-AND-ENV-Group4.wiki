@@ -17,5 +17,6 @@
 
 * [Task 6](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Task-6-:-Pipeline)
 
+* [Task 7](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Task-7-:-Update-pipeline,-Create-dockerfile)
 
 
