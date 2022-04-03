@@ -21,10 +21,10 @@
 | --- | --- | --- | --- |
 | 1 | it62070023 | 19% | 15% |
 | 2 | it62070042 | 20% | 7% |
-| 3 | it62070120 | 17% | 20% |
+| 3 | it62070120 | 17% | 19% |
 | 4 | maousaka | 13% | 12% |
-| 5 | panupongth148 | 14% | 23% |
-| 6 | Gnowawis | 17% | 23% |
+| 5 | panupongth148 | 15% | 24% |
+| 6 | Gnowawis | 16% | 23% |
 
 ## Line change และ จำนวน commit ของ Code
 | No. | Name | Line Change (%) | No. of Commit (%) |
