@@ -5,11 +5,16 @@
 ### Login page
 ![image](https://user-images.githubusercontent.com/97428822/163729427-dedce0ed-24a7-498c-81c0-593f493e8b3f.png)
 
+* หน้านี้ user จะทำการ login เพื่อที่ทำการเข้าสุ่ระบบด้วย account ของตน
+
 ### Main Page
 ![main page](https://cdn.discordapp.com/attachments/936973271646220378/965331946186104862/unknown.png)
 
+* หน้านี้จะเป็นหน้า Promotion เพื่อและจะมีแถบค้นหาเพื่อที่จะค้นหาหนังสือ
+
 ### Detail searched book page
 ![Detail](https://cdn.discordapp.com/attachments/936973271646220378/965331875260424212/unknown.png)
+* หน้านี้จะแสดงหน้าหนังสือที่ค้นหา โดยจะแสดงรายละเอียดราคาและ filter ต่างๆ
 
 # สรุปการมีส่วนร่วมก่อนหลัง feature ใหม่
 **หมายเหตุ ในตารางนี้ไม่ได้นำ การมีส่วนที่พลาดเอา package-lock.json ขึ้นมาคำนวณเพื่องจากจะทำให้คำนวณยากและตอนนำขึ้นนั้นไม่ได้พัฒนาที่ที่เยอะจึงไม่นำมา**
