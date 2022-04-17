@@ -18,7 +18,15 @@
 
 ## Test
 ### เครื่องมือที่ใช้ test
-
+- Unit Test
+    * Frontend: cypress
+    * Backend: mocha & chai
+- Component Test
+    * Frontend: cypress
+    * Backend: mocha & chai
+- End-to-End Test
+    * Frontend: cypress
+    * Backend: cypress
 
 # สรุปการมีส่วนร่วมก่อนหลัง feature ใหม่
 **หมายเหตุ ในตารางนี้ไม่ได้นำ การมีส่วนที่พลาดเอา package-lock.json ขึ้นมาคำนวณเพื่องจากจะทำให้คำนวณยากและตอนนำขึ้นนั้นไม่ได้พัฒนาที่ที่เยอะจึงไม่นำมา**
