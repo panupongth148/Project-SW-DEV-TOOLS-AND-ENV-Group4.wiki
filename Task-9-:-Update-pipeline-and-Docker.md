@@ -18,7 +18,7 @@
 ## Jenkins auto-build
 | Date | Build | Build success | Build failure |
 | --- | --- | --- | --- |
-| 2022/04/16 | 12 | 0 | 12 |
+| 2022/04/17 | 12 | 0 | 12 |
 
 ## Line change และ จำนวน commit ของ Wiki
 | No. | Name | Line Change (%) | No. of Commit (%) |
