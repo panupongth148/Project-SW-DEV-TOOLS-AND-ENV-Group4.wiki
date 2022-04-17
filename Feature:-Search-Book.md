@@ -2,8 +2,8 @@
 [feature Search book ค้นหาหนังสือ](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Feature--%E0%B8%84%E0%B9%89%E0%B8%99%E0%B8%AB%E0%B8%B2%E0%B8%AB%E0%B8%99%E0%B8%B1%E0%B8%87%E0%B8%AA%E0%B8%B7%E0%B8%AD)
 
 # สรุปการมีส่วนร่วมก่อนหลัง feature ใหม่
-
-## ก่อน
+**หมายเหตุ ในตารางนี้ไม่ได้นำ การมีส่วนที่พลาดเอา package-lock.json ขึ้นมาคำนวณเพื่องจากจะทำให้คำนวณยากและตอนนำขึ้นนั้นไม่ได้พัฒนาที่ที่เยอะจึงไม่นำมา**
+## ก่อน feature
 ### Line change และ จำนวน commit ของ Code
 | No. | Name | Line Change (%) | No. of Commit (%) |
 | --- | --- | --- | --- |
@@ -14,7 +14,7 @@
 | 5 | panupongth148 | 30.63% | 39.80% |
 | 6 | Gnowawis | 15.37% | 12.62% |
 
-## หลัง
+## หลัง เพิ่ม feature
 ### Line change และ จำนวน commit ของ Code
 | No. | Name | Line Change (%) | No. of Commit (%) |
 | --- | --- | --- | --- |
