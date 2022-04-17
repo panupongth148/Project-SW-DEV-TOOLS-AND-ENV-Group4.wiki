@@ -21,4 +21,5 @@
 
 * [Task 8](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Task-8-Update-pipeline,-Versioning-services,-Build-and-Deploy)
 
+* [Task 9](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/Task-9-:-Update-pipeline-and-Docker)
 
