@@ -14,6 +14,13 @@
 ## 12 factor with docker
 - [12-factor with docker](https://github.com/panupongth148/Project-SW-DEV-TOOLS-AND-ENV-Group4/wiki/12-factor-with-Docker)
 
+
+## Jenkins auto-build
+| Date | Build | Build success | Build failure |
+| --- | --- | --- | --- |
+| 2022/03/28 | 1 | 0 | 1 |
+| 2022/03/28 | 4 | 1 | 3 |
+
 ## Line change และ จำนวน commit ของ Wiki
 | No. | Name | Line Change (%) | No. of Commit (%) |
 | --- | --- | --- | --- |
