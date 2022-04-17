@@ -1,5 +1,5 @@
-## 12 Factor App
- เป็น Checklist หรือ แนวคิด ที่ใช้สำหรับการพัฒนา application ของเราโดยพูดถึง microservice, container devops จะมีเรื่อง 12 factor เข้ามาเสมอ โดยทั้ง docker และ kubernetes
+## 12-factor with Docker
+> เป็น Checklist หรือ แนวคิด ที่ใช้สำหรับการพัฒนา application ของเราโดยพูดถึง microservice, container devops จะมีเรื่อง 12 factor เข้ามาเสมอ โดยทั้ง docker และ kubernetes
 ### 1. Codebase
 * คือโค้ดควรอยู่ที่เดียวกัน version เดียวกัน โดย control version ที่ git, sub version โดย 1 โปรเจคควรมีแค่ที่เดียว ถึงแม้ว่าจะทำ microservice ที่มีหลายๆ service ก็ควรอยู่ที่ repository เดียวกัน การใช้โปรเจ็คร่วมกันเพื่อลดปัญหาการ comunication กันภายใน ก่อนที่จะแยก repo ควรทำแบบที่รวม repo กัน แล้วทำงานให้ได้ก่อน แล้วเมื่อทำงานได้แล้วจะแยกแต่ละ service ออกจากกันที่หลังก็ได้
 ### 2. Dependencies
